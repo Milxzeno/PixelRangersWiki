@@ -1,0 +1,365 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net: deny everything by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Core primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+    function incoming() {
+      return request.resource.data;
+    }
+    function existing() {
+      return resource.data;
+    }
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+    function isOwner(userId) {
+      return isVerifiedUser() && request.auth.uid == userId;
+    }
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'zunnedheart@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // Validation Blueprints
+    function isValidUserProfile(data) {
+      return data.keys().hasAll(['uid', 'displayName', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'photoURL', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && (!('photoURL' in data) || (data.photoURL is string && data.photoURL.size() <= 512))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidTracker(data) {
+      return data.keys().hasAll(['uid', 'redeemedCodes', 'bookmarkedIds', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'redeemedCodes', 'bookmarkedIds', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.redeemedCodes is list
+        && data.redeemedCodes.size() <= 50
+        && (data.redeemedCodes.size() == 0 || (data.redeemedCodes[0] is string && data.redeemedCodes[0].size() <= 64))
+        && data.bookmarkedIds is list
+        && data.bookmarkedIds.size() <= 50
+        && (data.bookmarkedIds.size() == 0 || (data.bookmarkedIds[0] is string && data.bookmarkedIds[0].size() <= 64))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWikiUnit(data) {
+      return data.keys().hasAll([
+          'id', 'name', 'title', 'rarity', 'element', 'role',
+          'attackType', 'deployCost', 'maxDps', 'baseDmg', 'spa',
+          'range', 'tier', 'obtainment', 'passiveName', 'passiveDesc', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'name', 'title', 'rarity', 'element', 'role',
+          'attackType', 'deployCost', 'maxDps', 'baseDmg', 'spa',
+          'range', 'tier', 'obtainment', 'passiveName', 'passiveDesc', 'imageUrl', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 100
+        && data.rarity in ['Exclusive', 'Secret', 'Mythic', 'Legendary', 'Epic', 'Rare', 'Common']
+        && data.element in ['Flame', 'Nature', 'Water', 'Dark', 'Light']
+        && data.role in ['DPS', 'Support', 'Hybrid']
+        && data.attackType is string && data.attackType.size() >= 1 && data.attackType.size() <= 40
+        && data.deployCost is number && data.deployCost >= 0 && data.deployCost <= 1000000
+        && data.maxDps is number && data.maxDps >= 0 && data.maxDps <= 100000000
+        && data.baseDmg is number && data.baseDmg >= 0 && data.baseDmg <= 100000000
+        && data.spa is number && data.spa > 0 && data.spa <= 120
+        && data.range is number && data.range >= 0 && data.range <= 1000
+        && data.tier is string && data.tier.size() >= 1 && data.tier.size() <= 40
+        && data.obtainment is string && data.obtainment.size() >= 1 && data.obtainment.size() <= 160
+        && data.passiveName is string && data.passiveName.size() >= 1 && data.passiveName.size() <= 80
+        && data.passiveDesc is string && data.passiveDesc.size() >= 1 && data.passiveDesc.size() <= 400
+        && (!('imageUrl' in data) || (data.imageUrl is string && data.imageUrl.size() <= 512))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWikiGear(data) {
+      return data.keys().hasAll([
+          'id', 'name', 'slot', 'rarity', 'primaryStat', 'secondaryStat',
+          'passiveEffect', 'source', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'name', 'slot', 'rarity', 'primaryStat', 'secondaryStat',
+          'passiveEffect', 'source', 'imageUrl', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && data.slot is string && data.slot.size() >= 1 && data.slot.size() <= 40
+        && data.rarity in ['Exclusive', 'Secret', 'Mythic', 'Legendary', 'Epic', 'Rare', 'Common']
+        && data.primaryStat is string && data.primaryStat.size() >= 1 && data.primaryStat.size() <= 80
+        && data.secondaryStat is string && data.secondaryStat.size() >= 1 && data.secondaryStat.size() <= 80
+        && data.passiveEffect is string && data.passiveEffect.size() >= 1 && data.passiveEffect.size() <= 320
+        && data.source is string && data.source.size() >= 1 && data.source.size() <= 140
+        && (!('imageUrl' in data) || (data.imageUrl is string && data.imageUrl.size() <= 512))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWikiItem(data) {
+      return data.keys().hasAll([
+          'id', 'name', 'category', 'rarity', 'description',
+          'dropLocation', 'stackCap', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'name', 'category', 'rarity', 'description',
+          'dropLocation', 'stackCap', 'imageUrl', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && data.category is string && data.category.size() >= 1 && data.category.size() <= 40
+        && data.rarity in ['Exclusive', 'Secret', 'Mythic', 'Legendary', 'Epic', 'Rare', 'Common']
+        && data.description is string && data.description.size() >= 1 && data.description.size() <= 320
+        && data.dropLocation is string && data.dropLocation.size() >= 1 && data.dropLocation.size() <= 160
+        && data.stackCap is number && data.stackCap >= 1 && data.stackCap <= 999999999
+        && (!('imageUrl' in data) || (data.imageUrl is string && data.imageUrl.size() <= 512))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWikiCode(data) {
+      return data.keys().hasAll(['id', 'code', 'rewards', 'status', 'requirement', 'addedDate', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'code', 'rewards', 'status', 'requirement', 'addedDate', 'updatedAt'])
+        && isValidId(data.id)
+        && data.code is string && data.code.size() >= 2 && data.code.size() <= 32
+        && data.rewards is string && data.rewards.size() >= 1 && data.rewards.size() <= 160
+        && data.status in ['Active', 'Expired']
+        && data.requirement is string && data.requirement.size() >= 1 && data.requirement.size() <= 80
+      && data.addedDate is string && data.addedDate.size() >= 1 && data.addedDate.size() <= 32
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidWikiSubtabs(data) {
+      return data.keys().hasAll(['id', 'gearSlots', 'itemCategories', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'gearSlots', 'itemCategories', 'showWorldBossGear', 'updatedAt'])
+        && isValidId(data.id)
+        && data.gearSlots is list
+        && data.gearSlots.size() >= 1 && data.gearSlots.size() <= 20
+        && data.gearSlots[0] is string && data.gearSlots[0].size() >= 1 && data.gearSlots[0].size() <= 40
+        && data.itemCategories is list
+        && data.itemCategories.size() >= 1 && data.itemCategories.size() <= 20
+        && data.itemCategories[0] is string && data.itemCategories[0].size() >= 1 && data.itemCategories[0].size() <= 40
+        && (!('showWorldBossGear' in data) || data.showWorldBossGear is bool)
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWikiTierlistConfig(data) {
+      return data.keys().hasAll(['id', 'rows', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'rows', 'unitOrder', 'updatedAt'])
+        && isValidId(data.id)
+        && data.rows is list
+        && data.rows.size() >= 1 && data.rows.size() <= 25
+        && data.rows[0] is map
+        && data.rows[0].keys().hasAll(['id', 'label', 'color'])
+        && data.rows[0].keys().hasOnly(['id', 'label', 'color'])
+        && isValidId(data.rows[0].id)
+        && data.rows[0].label is string && data.rows[0].label.size() >= 1 && data.rows[0].label.size() <= 40
+        && data.rows[0].color is string && data.rows[0].color.size() >= 1 && data.rows[0].color.size() <= 24
+        && (!('unitOrder' in data) || (
+          data.unitOrder is list
+          && data.unitOrder.size() <= 300
+          && (data.unitOrder.size() == 0 || (data.unitOrder[0] is string && data.unitOrder[0].size() >= 1 && data.unitOrder[0].size() <= 64))
+        ))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWikiBanner(data) {
+      return data.keys().hasAll(['id', 'imageUrl', 'title', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'imageUrl', 'title', 'subtitle', 'updatedAt'])
+        && isValidId(data.id)
+        && data.imageUrl is string && data.imageUrl.size() >= 1 && data.imageUrl.size() <= 512
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 80
+        && (!('subtitle' in data) || (data.subtitle is string && data.subtitle.size() <= 160))
+        && data.updatedAt is timestamp;
+    }
+
+    // Admins registry (read-only by owner/admin)
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && isVerifiedUser() && request.auth.uid == adminId;
+      allow list, write: if false;
+    }
+
+    // User Profiles & Trackers (PII isolated to owner)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'updatedAt']);
+      allow delete: if false;
+
+      match /tracker/{trackerId} {
+        allow get: if isValidId(userId) && isValidId(trackerId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.uid == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(trackerId)
+          && isOwner(userId)
+          && exists(/databases/$(database)/documents/users/$(userId))
+          && isValidTracker(incoming())
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(trackerId)
+          && isOwner(userId)
+          && isValidTracker(incoming())
+          && incoming().uid == existing().uid
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['redeemedCodes', 'bookmarkedIds', 'updatedAt']);
+        allow delete: if false;
+      }
+    }
+
+    // Public Wiki Database Collections (Non-PII game data; Admin-only writes)
+    match /wiki_units/{unitId} {
+      allow get: if isValidId(unitId);
+      allow list: if request.query.limit is int && request.query.limit <= 200;
+      allow create: if isValidId(unitId)
+        && isAdmin()
+        && isValidWikiUnit(incoming())
+        && incoming().id == unitId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(unitId)
+        && isAdmin()
+        && isValidWikiUnit(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'title', 'rarity', 'element', 'role',
+          'attackType', 'deployCost', 'maxDps', 'baseDmg', 'spa',
+          'range', 'tier', 'obtainment', 'passiveName', 'passiveDesc', 'imageUrl', 'updatedAt'
+        ]);
+      allow delete: if isValidId(unitId) && isAdmin();
+    }
+
+    match /wiki_gear/{gearId} {
+      allow get: if isValidId(gearId);
+      allow list: if request.query.limit is int && request.query.limit <= 200;
+      allow create: if isValidId(gearId)
+        && isAdmin()
+        && isValidWikiGear(incoming())
+        && incoming().id == gearId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(gearId)
+        && isAdmin()
+        && isValidWikiGear(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'slot', 'rarity', 'primaryStat', 'secondaryStat',
+          'passiveEffect', 'source', 'imageUrl', 'updatedAt'
+        ]);
+      allow delete: if isValidId(gearId) && isAdmin();
+    }
+
+    match /wiki_items/{itemId} {
+      allow get: if isValidId(itemId);
+      allow list: if request.query.limit is int && request.query.limit <= 200;
+      allow create: if isValidId(itemId)
+        && isAdmin()
+        && isValidWikiItem(incoming())
+        && incoming().id == itemId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(itemId)
+        && isAdmin()
+        && isValidWikiItem(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'category', 'rarity', 'description',
+          'dropLocation', 'stackCap', 'imageUrl', 'updatedAt'
+        ]);
+      allow delete: if isValidId(itemId) && isAdmin();
+    }
+
+    match /wiki_codes/{codeId} {
+      allow get: if isValidId(codeId);
+      allow list: if request.query.limit is int && request.query.limit <= 200;
+      allow create: if isValidId(codeId)
+        && isAdmin()
+        && isValidWikiCode(incoming())
+        && incoming().id == codeId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(codeId)
+        && isAdmin()
+        && isValidWikiCode(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'code', 'rewards', 'status', 'requirement', 'addedDate', 'updatedAt'
+        ]);
+      allow delete: if isValidId(codeId) && isAdmin();
+    }
+
+    match /wiki_settings/{settingId} {
+      allow get: if isValidId(settingId);
+      allow list: if false;
+      allow create: if isValidId(settingId)
+        && isAdmin()
+        && isValidWikiSubtabs(incoming())
+        && incoming().id == settingId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(settingId)
+        && isAdmin()
+        && isValidWikiSubtabs(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['gearSlots', 'itemCategories', 'showWorldBossGear', 'updatedAt']);
+      allow delete: if isValidId(settingId) && isAdmin();
+    }
+
+    match /wiki_tier_config/{configId} {
+      allow get: if isValidId(configId);
+      allow list: if false;
+      allow create: if isValidId(configId)
+        && isAdmin()
+        && isValidWikiTierlistConfig(incoming())
+        && incoming().id == configId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(configId)
+        && isAdmin()
+        && isValidWikiTierlistConfig(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['rows', 'unitOrder', 'updatedAt']);
+      allow delete: if isValidId(configId) && isAdmin();
+    }
+
+    match /wiki_banner/{bannerId} {
+      allow get: if isValidId(bannerId);
+      allow list: if false;
+      allow create: if isValidId(bannerId)
+        && isAdmin()
+        && isValidWikiBanner(incoming())
+        && incoming().id == bannerId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(bannerId)
+        && isAdmin()
+        && isValidWikiBanner(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['imageUrl', 'title', 'subtitle', 'updatedAt']);
+      allow delete: if isValidId(bannerId) && isAdmin();
+    }
+  }
+}

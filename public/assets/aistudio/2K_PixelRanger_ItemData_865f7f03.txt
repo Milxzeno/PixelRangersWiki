@@ -1,0 +1,1330 @@
+==================================================
+2K PIXEL RANGER FULL ITEM DATA EXTRACTOR
+==================================================
+Place: 81530008908818
+Player: ?
+Generated: 2026-12-15 22:31:12
+
+
+########## GEAR (0 ชิ้น) ##########
+
+[GEAR] Acid Mantle
+  ID     = wb_acid_mantle
+  ICON   = 1  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Amberwing Shellplate
+  ID     = wb_chomei_armor
+  ICON   = 20  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Anubis Sword
+  ID     = anubis_sword
+  ICON   = 14  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Apefur Warplate
+  ID     = wb_son_goku_armor
+  ICON   = 11  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Archaeologist Shades
+  ID     = archaeologist_shades
+  ICON   = 23  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Bakeneko Hood
+  ID     = wb_matatabi_armor
+  ICON   = 5  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Beetle Brooch
+  ID     = beetle_brooch
+  ICON   = 30  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Beetle Horn Glaive
+  ID     = wb_chomei_weapon
+  ICON   = 19  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Blackmark Fox Fang
+  ID     = wb_kurama_weapon
+  ICON   = 25  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Blue Flame Claw
+  ID     = wb_blue_flame_claw
+  ICON   = 5  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Boundless Blindfold
+  ID     = limitless_blindfold
+  ICON   = 25  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Broken-Horn Oxplate
+  ID     = wb_gyuki_armor
+  ICON   = 23  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Captain's Coat
+  ID     = captain_coat
+  ICON   = 5  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 2
+
+[GEAR] Caustic Bubble Wand
+  ID     = wb_saiken_weapon
+  ICON   = 16  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Clima-Rod
+  ID     = clima_tact
+  ICON   = 21  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Cloud Scarf
+  ID     = cloud_scarf
+  ICON   = 15  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Concentric Eye Relic
+  ID     = wb_ten_tails_accessory
+  ICON   = 30  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Coral Carapace Mace
+  ID     = wb_isobu_weapon
+  ICON   = 7  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Coral Eye Seal
+  ID     = wb_isobu_accessory
+  ICON   = 9  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Coral Shell Guard
+  ID     = wb_coral_shell
+  ICON   = 2  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Crazed Diamond Gauntlet
+  ID     = diamond_gauntlet
+  ICON   = 18  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Cursed Blade
+  ID     = cursed_blade
+  ICON   = 1  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 1
+
+[GEAR] Cursed Gauntlet
+  ID     = cursed_gauntlet
+  ICON   = 11  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Cursed Scarf
+  ID     = cursed_scarf
+  ICON   = 26  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Cursed Talisman
+  ID     = cursed_talisman
+  ICON   = 3  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 1
+
+[GEAR] Cursed Vambrace
+  ID     = cursed_vambrace
+  ICON   = 12  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] DIOS' Knives
+  ID     = dio_knives
+  ICON   = 16  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Dragon-Bone
+  ID     = dragon_bone
+  ICON   = 4  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Dune Claw Gauntlet
+  ID     = wb_shukaku_weapon
+  ICON   = 1  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Emerald Buckle
+  ID     = emerald_buckle
+  ICON   = 32  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] F*CKYOUSMART
+  ID     = dev_fys
+  ICON   = 1  (ตาราง icon ในแผ่น DevGear)
+  ATLAS  = DevGear
+  RBAssetId = rbxassetid://139598358742072
+  WORLD  = 0
+
+[GEAR] Fire Bead Bracelet
+  ID     = fire_bead_bracelet
+  ICON   = 22  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Five-Tip Steam Seal
+  ID     = wb_kokuo_accessory
+  ICON   = 15  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Gakuran Coat
+  ID     = gakuran_coat
+  ICON   = 8  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 3
+
+[GEAR] Gem Launcher
+  ID     = gem_launcher
+  ICON   = 15  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Golden Life Guard
+  ID     = gold_beetle_guard
+  ICON   = 21  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Golden Sash
+  ID     = golden_sash
+  ICON   = 14  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Hermit Violet Whip
+  ID     = hermit_whip
+  ICON   = 22  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Husk Thornblade
+  ID     = wb_ten_tails_weapon
+  ICON   = 28  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Ifrit Boot
+  ID     = ifrit_boot
+  ICON   = 18  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Ink Fang Blade
+  ID     = wb_ink_fang
+  ICON   = 6  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Ink Sucker Gauntlet
+  ID     = wb_gyuki_weapon
+  ICON   = 22  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Inverse Heaven Spear
+  ID     = inverted_spear
+  ICON   = 1  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Ivory Hornplate
+  ID     = wb_kokuo_armor
+  ICON   = 14  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Jubiro Huskplate
+  ID     = wb_ten_tails_armor
+  ICON   = 29  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Karate Obi
+  ID     = karate_obi
+  ICON   = 16  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Ki Gauntlet
+  ID     = db_ki-gauntlet
+  ICON   = 3  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Lava Horn Knuckles
+  ID     = wb_son_goku_weapon
+  ICON   = 10  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Lava Staff
+  ID     = wb_lava_staff
+  ICON   = 7  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Log Compass
+  ID     = log_pose
+  ICON   = 6  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 2
+
+[GEAR] Medic Satchel
+  ID     = medic_satchel
+  ICON   = 20  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Nine-Lobed Foxfire Crest
+  ID     = wb_kurama_accessory
+  ICON   = 27  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Ninefold Fox Cloak
+  ID     = wb_nine_tails_cloak
+  ICON   = 3  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Ninefold Fox Mantle
+  ID     = wb_kurama_armor
+  ICON   = 26  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Orb Radar
+  ID     = db_dragon-radar
+  ICON   = 12  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Pearl Slug Mantle
+  ID     = wb_saiken_armor
+  ICON   = 17  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Piccolon Cape
+  ID     = db_piccolo-cape
+  ICON   = 7  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Pirate Cutlass
+  ID     = pirate_cutlass
+  ICON   = 4  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 2
+
+[GEAR] Potaro Earrings
+  ID     = db_potara
+  ICON   = 10  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Power Pole
+  ID     = db_power-pole
+  ICON   = 1  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Prankster Cloud
+  ID     = playful_cloud
+  ICON   = 3  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Purple Gauntlet
+  ID     = purple_gauntlet
+  ICON   = 29  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Quake Ring
+  ID     = quake_ring
+  ICON   = 24  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Ratio Blade
+  ID     = ratio_blade
+  ICON   = 10  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Red-Eye Wing Brooch
+  ID     = wb_chomei_accessory
+  ICON   = 21  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Resonance Hammer
+  ID     = resonance_hammer
+  ICON   = 7  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Resonance Nails
+  ID     = resonance_nails
+  ICON   = 8  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Ripple Gloves
+  ID     = hamon_gloves
+  ICON   = 7  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 3
+
+[GEAR] Saiyo Armor
+  ID     = db_saiyan-armor
+  ICON   = 5  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Sand Gourd
+  ID     = wb_sand_gourd
+  ICON   = 4  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Sand-Seal Gourd
+  ID     = wb_shukaku_accessory
+  ICON   = 3  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Scout Vest
+  ID     = db_scout-vest
+  ICON   = 8  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Scouter
+  ID     = db_scouter
+  ICON   = 9  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Senzo Pouch
+  ID     = db_senzu-pouch
+  ICON   = 11  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Seven Wings
+  ID     = wb_seven_wings
+  ICON   = 8  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Silver Charger Rapier
+  ID     = silver_rapier
+  ICON   = 13  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Six-Ring Acid Vial
+  ID     = wb_saiken_accessory
+  ICON   = 18  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Slayer Demon Blade
+  ID     = slaughter_demon
+  ICON   = 5  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Sorcery Uniform
+  ID     = jujutsu_uniform
+  ICON   = 2  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 1
+
+[GEAR] Soulsplit Katana
+  ID     = split_soul_katana
+  ICON   = 2  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Spotted Cap
+  ID     = spotted_cap
+  ICON   = 19  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Star Platina Gauntlet
+  ID     = star_gauntlet
+  ICON   = 17  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Stardust Chain
+  ID     = stardust_chain
+  ICON   = 31  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Steam Horn
+  ID     = wb_steam_horn
+  ICON   = 9  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Steam Horn Pike
+  ID     = wb_kokuo_weapon
+  ICON   = 13  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Stone Freedom Bracer
+  ID     = thread_bracer
+  ICON   = 24  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Stone Mask Charm
+  ID     = mask_charm
+  ICON   = 9  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 3
+
+[GEAR] Straw Hat
+  ID     = straw_hat
+  ICON   = 13  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Talisman Spear
+  ID     = talisman_spear
+  ICON   = 27  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Tanuki Dune Guard
+  ID     = wb_shukaku_armor
+  ICON   = 2  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Tentacle-Knot Seal
+  ID     = wb_gyuki_accessory
+  ICON   = 24  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] The Grasp Glove
+  ID     = hand_glove
+  ICON   = 19  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Thousand-League Chain
+  ID     = thousand_mile_chain
+  ICON   = 6  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Three-Spine Shellplate
+  ID     = wb_isobu_armor
+  ICON   = 8  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Three-Sword Harness
+  ID     = three_sword_harness
+  ICON   = 17  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[GEAR] Time-Stop Fist
+  ID     = world_fist
+  ICON   = 20  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[GEAR] Training Club
+  ID     = db_training-club
+  ICON   = 4  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Tranks Sword
+  ID     = db_trunks-sword
+  ICON   = 2  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Truth-Seeking Orb
+  ID     = wb_truth_orb
+  ICON   = 10  (ตาราง icon ในแผ่น BossPerkGear)
+  ATLAS  = BossPerkGear
+  RBAssetId = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  WORLD  = 0
+
+[GEAR] Twin-Eye Flame Charm
+  ID     = wb_matatabi_accessory
+  ICON   = 6  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Twinflame Claws
+  ID     = wb_matatabi_weapon
+  ICON   = 4  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Volcanic Horn Seal
+  ID     = wb_son_goku_accessory
+  ICON   = 12  (ตาราง icon ในแผ่น WorldBossGear)
+  ATLAS  = WorldBossGear
+  RBAssetId = rbxassetid://72277277655496
+  WORLD  = 0
+
+[GEAR] Weighted Gi
+  ID     = db_weighted-gi
+  ICON   = 6  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[GEAR] Wrapped Cleaver
+  ID     = wrapped_cleaver
+  ICON   = 28  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Yuto's Katana
+  ID     = yuta_katana
+  ICON   = 9  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[GEAR] Zipper Fingers Cuff
+  ID     = zipper_cuff
+  ICON   = 23  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+
+########## MATERIALS (0 ชนิด) ##########
+
+[MATERIAL] Arrow Shard
+  ID     = arrow_shard
+  ICON   = 18  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 3
+
+[MATERIAL] Awakened Core
+  ID     = awakened_core
+  ICON   = 6  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Binding Scroll
+  ID     = binding_scroll
+  ICON   = 35  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[MATERIAL] Black Wing Feather
+  ID     = black_wing_feather
+  ICON   = 9  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Blue Gate Essence
+  ID     = gate_essence
+  ICON   = nil  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = N/A
+
+[MATERIAL] Crystal Orb Fragment
+  ID     = crystal_orb_fragment
+  ICON   = 10  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Cursed Core
+  ID     = cursed_core
+  ICON   = 12  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 1
+
+[MATERIAL] Cursed Gem
+  ID     = cursed_gem
+  ICON   = 36  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[MATERIAL] Cursed Shard
+  ID     = cursed_shard
+  ICON   = 11  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 1
+
+[MATERIAL] Dawn Cloud
+  ID     = dawn_cloud
+  ICON   = 5  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Demon Fruit Essence
+  ID     = fruit_essence
+  ICON   = 16  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 2
+
+[MATERIAL] Dragon Orb 1-Star
+  ID     = db_dragon-ball-1-star
+  ICON   = 1  (ตาราง icon ในแผ่น DragonBalls)
+  ATLAS  = DragonBalls
+  RBAssetId = rbxassetid://135653044325213
+  WORLD  = 4
+
+[MATERIAL] Dragon Orb 2-Star
+  ID     = db_dragon-ball-2-star
+  ICON   = 2  (ตาราง icon ในแผ่น DragonBalls)
+  ATLAS  = DragonBalls
+  RBAssetId = rbxassetid://135653044325213
+  WORLD  = 4
+
+[MATERIAL] Dragon Orb 3-Star
+  ID     = db_dragon-ball-3-star
+  ICON   = 3  (ตาราง icon ในแผ่น DragonBalls)
+  ATLAS  = DragonBalls
+  RBAssetId = rbxassetid://135653044325213
+  WORLD  = 4
+
+[MATERIAL] Dragon Orb 4-Star
+  ID     = db_dragon-ball-4-star
+  ICON   = 4  (ตาราง icon ในแผ่น DragonBalls)
+  ATLAS  = DragonBalls
+  RBAssetId = rbxassetid://135653044325213
+  WORLD  = 4
+
+[MATERIAL] Dragon Orb 5-Star
+  ID     = db_dragon-ball-5-star
+  ICON   = 5  (ตาราง icon ในแผ่น DragonBalls)
+  ATLAS  = DragonBalls
+  RBAssetId = rbxassetid://135653044325213
+  WORLD  = 4
+
+[MATERIAL] Dragon Orb 6-Star
+  ID     = db_dragon-ball-6-star
+  ICON   = 6  (ตาราง icon ในแผ่น DragonBalls)
+  ATLAS  = DragonBalls
+  RBAssetId = rbxassetid://135653044325213
+  WORLD  = 4
+
+[MATERIAL] Dragon Orb 7-Star
+  ID     = db_dragon-ball-7-star
+  ICON   = 7  (ตาราง icon ในแผ่น DragonBalls)
+  ATLAS  = DragonBalls
+  RBAssetId = rbxassetid://135653044325213
+  WORLD  = 4
+
+[MATERIAL] Element Trial
+  ID     = element_trial
+  ICON   = 16  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Evolution Crystal
+  ID     = evo_crystal
+  ICON   = 10  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = N/A
+
+[MATERIAL] Focus Crystal
+  ID     = db_focus-crystal
+  ICON   = 16  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[MATERIAL] God Ki Core
+  ID     = db_god-ki-core
+  ICON   = 14  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[MATERIAL] Gojin Eye
+  ID     = gojo_eye
+  ICON   = 34  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 1
+
+[MATERIAL] Golden Core
+  ID     = db_golden-core
+  ICON   = 17  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[MATERIAL] Hakki Shard
+  ID     = haki_shard
+  ICON   = 2  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Hollow Hole Core
+  ID     = hollow_hole_core
+  ICON   = 5  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Hollow Mask
+  ID     = hollow_mask
+  ICON   = 7  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Ifrit Ember
+  ID     = ifrit_ember
+  ICON   = 9  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Jotaru Part 4 Cap
+  ID     = jotaro_cap
+  ICON   = 38  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[MATERIAL] Legendary Ki
+  ID     = db_legendary-ki
+  ICON   = 20  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[MATERIAL] Liberation Drum
+  ID     = drum_of_liberation
+  ICON   = 4  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Majin Seal
+  ID     = db_majin-seal
+  ICON   = 19  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[MATERIAL] Mint Blossom
+  ID     = mint_blossom
+  ICON   = 11  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Monarch Shard
+  ID     = monarch_shard
+  ICON   = nil  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = N/A
+
+[MATERIAL] Moon Fang Core
+  ID     = moon_fang_core
+  ICON   = 8  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Old Blade Shard
+  ID     = old_blade_shard
+  ICON   = 14  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Op-Room Core
+  ID     = room_core
+  ICON   = 10  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Perfect Cello Core
+  ID     = db_perfect-cell-core
+  ICON   = 18  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[MATERIAL] Pirate Doubloon
+  ID     = pirate_doubloon
+  ICON   = 15  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 2
+
+[MATERIAL] Rainbow Star
+  ID     = xp_star_rainbow
+  ICON   = 3  (ตาราง icon ในแผ่น XpStars)
+  ATLAS  = XpStars
+  RBAssetId = ATLAS:XpStars ICON:3
+  WORLD  = N/A
+
+[MATERIAL] Red Star
+  ID     = xp_star_red
+  ICON   = 2  (ตาราง icon ในแผ่น XpStars)
+  ATLAS  = XpStars
+  RBAssetId = ATLAS:XpStars ICON:2
+  WORLD  = N/A
+
+[MATERIAL] Reishi Coin
+  ID     = reishi_coin
+  ICON   = 11  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Release Scroll
+  ID     = release_scroll
+  ICON   = 6  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Requiem Arrow
+  ID     = requiem_arrow
+  ICON   = 37  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[MATERIAL] Requiem Core
+  ID     = requiem_core
+  ICON   = 19  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 3
+
+[MATERIAL] Saiyo Spark
+  ID     = db_saiyan-spark
+  ICON   = 13  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[MATERIAL] Sea Map Fragment
+  ID     = sea_map_fragment
+  ICON   = 3  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Sea Prism Shard
+  ID     = sea_shard
+  ICON   = 14  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 2
+
+[MATERIAL] Seastone Chunk
+  ID     = seastone_chunk
+  ICON   = 7  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Silver Cross
+  ID     = silver_cross
+  ICON   = 4  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Skull Badge
+  ID     = skull_badge
+  ICON   = 13  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Soul Candy
+  ID     = soul_candy
+  ICON   = 2  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Special Grade Seal
+  ID     = special_seal
+  ICON   = 13  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 1
+
+[MATERIAL] Spirit Ribbon
+  ID     = spirit_ribbon
+  ICON   = 12  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Spirit Shard
+  ID     = spirit_shard
+  ICON   = 1  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Stone Mask Fragment
+  ID     = mask_fragment
+  ICON   = 17  (ตาราง icon ในแผ่น LegacyItems)
+  ATLAS  = LegacyItems
+  RBAssetId = rbxassetid://96307415812012
+  WORLD  = 3
+
+[MATERIAL] Storm Pearl
+  ID     = storm_pearl
+  ICON   = 12  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Story Book
+  ID     = story_book
+  ICON   = 15  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Sukuro Finger
+  ID     = sukuna_finger
+  ICON   = 1  (ตาราง icon ในแผ่น SukunaRelic)
+  ATLAS  = SukunaRelic
+  RBAssetId = rbxassetid://116015920341265
+  WORLD  = 1
+
+[MATERIAL] Sword Fragment
+  ID     = sword_fragment
+  ICON   = 3  (ตาราง icon ในแผ่น SpiritItems)
+  ATLAS  = SpiritItems
+  RBAssetId = rbxassetid://114115553573571
+  WORLD  = 5
+
+[MATERIAL] Sword Ore
+  ID     = sword_ore
+  ICON   = 8  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Time-Stop Watch
+  ID     = world_watch
+  ICON   = 39  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[MATERIAL] Training Band
+  ID     = training_band
+  ICON   = 1  (ตาราง icon ในแผ่น OnePiece)
+  ATLAS  = OnePiece
+  RBAssetId = rbxassetid://114146765649258
+  WORLD  = 2
+
+[MATERIAL] Ultra Sign Shard
+  ID     = db_ultra-instinct-shard
+  ICON   = 15  (ตาราง icon ในแผ่น Items)
+  ATLAS  = Items
+  RBAssetId = rbxassetid://135401978298873
+  WORLD  = 4
+
+[MATERIAL] Vampire Mask
+  ID     = vampire_mask
+  ICON   = 40  (ตาราง icon ในแผ่น Default)
+  ATLAS  = Default
+  RBAssetId = rbxassetid://101579101475677
+  WORLD  = 3
+
+[MATERIAL] Yellow Star
+  ID     = xp_star_yellow
+  ICON   = 1  (ตาราง icon ในแผ่น XpStars)
+  ATLAS  = XpStars
+  RBAssetId = ATLAS:XpStars ICON:1
+  WORLD  = N/A
+
+
+########## ATLAS/RBAsset MAP (ทั้งหมด) ##########
+
+  Effects-5 = rbxassetid://84452649133381
+  OnePiece = rbxassetid://114146765649258
+  Effects-2 = rbxassetid://84748604686948
+  SukunaRelic = rbxassetid://116015920341265
+  Crisp-goku-blue = rbxassetid://116278111625205
+  Units-6 = rbxassetid://111325600829751
+  DevGear = rbxassetid://139598358742072
+  Evolve = rbxassetid://82002822817538
+  GokuForms-2 = rbxassetid://85817853640427
+  Units-7 = rbxassetid://77781261822304
+  LegacyUnits = rbxassetid://116015920341265
+  Units-3 = rbxassetid://119763681946829
+  Effects-3 = rbxassetid://139505150036124
+  EnemyWalk = rbxassetid://114391027720942
+  Crisp-goku-ui-sign = rbxassetid://112024976358035
+  Stage-namek = rbxassetid://131071076394180
+  Crisp-goku-ssj2 = rbxassetid://116194881079610
+  Bases = rbxassetid://88936203086976
+  Units-5 = rbxassetid://131891690860036
+  LegacyItems = rbxassetid://96307415812012
+  Effects-1 = rbxassetid://83708548949556
+  BossPerkGear = <Content EditableImage> (เกมใช้ rbxassetid จาก BossPerkGearArt.get() ใน Client)
+  Stage-tournament-of-power = rbxassetid://90789892371097
+  DragonBalls = rbxassetid://135653044325213
+  Effects-4 = rbxassetid://111883116190757
+  Units-1 = rbxassetid://72265247697630
+  Stage-world-tournament = rbxassetid://81864757847399
+  SpiritItems = rbxassetid://114115553573571
+  Crisp-Transforms = rbxassetid://114479227316308
+  GokuEvolve = rbxassetid://90545953345100
+  Enemies = rbxassetid://95889041864311
+  Stage-capsule-city-ruins = rbxassetid://77116152903958
+  Effects-7 = rbxassetid://93938990808786
+  Units-4 = rbxassetid://136025769834660
+  WorldBossGear = rbxassetid://72277277655496
+  Stage-hyperbolic-time-chamber = rbxassetid://72298525998707
+  Items = rbxassetid://135401978298873
+  Stage-rocky-wasteland = rbxassetid://93516150412152
+  Default = rbxassetid://101579101475677
+  Crisp-goku-ssj3 = rbxassetid://118478568726560
+  GokuForms-1 = rbxassetid://87005803734271
+  Crisp-goku-god = rbxassetid://111371883332549
+  Effects-6 = rbxassetid://140399270357118
+  Units-2 = rbxassetid://117878308898593
+
+########## MATERIAL ORDER (63 ช่อง) ##########
+
+  [1] sukuna_finger
+  [2] evo_crystal
+  [3] gate_essence
+  [4] monarch_shard
+  [5] cursed_shard
+  [6] cursed_core
+  [7] special_seal
+  [8] sea_shard
+  [9] pirate_doubloon
+  [10] fruit_essence
+  [11] mask_fragment
+  [12] arrow_shard
+  [13] requiem_core
+  [14] gojo_eye
+  [15] binding_scroll
+  [16] cursed_gem
+  [17] requiem_arrow
+  [18] jotaro_cap
+  [19] world_watch
+  [20] vampire_mask
+  [21] spirit_shard
+  [22] soul_candy
+  [23] sword_fragment
+  [24] silver_cross
+  [25] hollow_hole_core
+  [26] release_scroll
+  [27] hollow_mask
+  [28] moon_fang_core
+  [29] black_wing_feather
+  [30] crystal_orb_fragment
+  [31] reishi_coin
+  [32] spirit_ribbon
+  [33] skull_badge
+  [34] old_blade_shard
+  [35] story_book
+  [36] element_trial
+  [37] training_band
+  [38] haki_shard
+  [39] sea_map_fragment
+  [40] drum_of_liberation
+  [41] dawn_cloud
+  [42] awakened_core
+  [43] seastone_chunk
+  [44] sword_ore
+  [45] ifrit_ember
+  [46] room_core
+  [47] mint_blossom
+  [48] storm_pearl
+  [49] db_majin-seal
+  [50] db_god-ki-core
+  [51] db_golden-core
+  [52] db_ultra-instinct-shard
+  [53] db_focus-crystal
+  [54] db_legendary-ki
+  [55] db_saiyan-spark
+  [56] db_perfect-cell-core
+  [57] db_dragon-ball-1-star
+  [58] db_dragon-ball-2-star
+  [59] db_dragon-ball-3-star
+  [60] db_dragon-ball-4-star
+  [61] db_dragon-ball-5-star
+  [62] db_dragon-ball-6-star
+  [63] db_dragon-ball-7-star
