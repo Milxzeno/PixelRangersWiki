@@ -1,0 +1,4288 @@
+============================================================
+ 2K | PIXEL RANGER - FULL GAME DATA DUMP
+ PlaceId : 81530008908818
+ Time    : 2026-12-15 21:46:17
+============================================================
+
+[1] UNITS  (171)
+------------------------------------------------------------
+#1  itadori
+  Name      : Itaru
+  FullName  : Itaru Yamadori
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1535 | ATK 153.4 | DEF 55 | SPD 105
+  Cost      : 120
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : true
+  Image     : PlayerSprites/itadori/front
+
+#2  nanami
+  Name      : Nanase
+  FullName  : Kenji Nanase
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1535 | ATK 140.8 | DEF 50 | SPD 105
+  Cost      : 120
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : true
+  Image     : PlayerSprites/nanami/front
+
+#3  mahito
+  Name      : Mahiro
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1615 | ATK 169.60000000000002 | DEF 55 | SPD 105
+  Cost      : 130
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : true
+  Image     : PlayerSprites/mahito/front
+
+#4  maki
+  Name      : Mako
+  FullName  : Mako Zenya
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Jumper
+  World     : CursedSorcery
+  Stats     : HP 963 | ATK 113.85 | DEF 25 | SPD 120
+  Cost      : 130
+  Basic     : nil
+  Ultimate  : nil (x2)
+  Playable  : true
+  Image     : PlayerSprites/maki/front
+
+#5  toji
+  Name      : Tobi
+  FullName  : Tobi Fushimi
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Jumper
+  World     : CursedSorcery
+  Stats     : HP 1008 | ATK 122.88 | DEF 25 | SPD 130
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : nil (x2)
+  Playable  : true
+  Image     : PlayerSprites/toji/front
+
+#6  yuta
+  Name      : Yuto
+  FullName  : Yuto Okkuma
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Jumper
+  World     : CursedSorcery
+  Stats     : HP 1008 | ATK 112.7 | DEF 25 | SPD 120
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : nil (x2)
+  Playable  : true
+  Image     : PlayerSprites/yuta/front
+
+#7  geto
+  Name      : Gento
+  FullName  : Suguro Gento
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Mage
+  World     : CursedSorcery
+  Stats     : HP 791 | ATK 117.60000000000001 | DEF 15 | SPD 100
+  Cost      : 160
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : true
+  Image     : PlayerSprites/geto/front
+
+#8  gojo
+  Name      : Gojin
+  FullName  : Satoshi Gojin
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Mage
+  World     : CursedSorcery
+  Stats     : HP 826 | ATK 129.92 | DEF 15 | SPD 100
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : true
+  Image     : PlayerSprites/gojo/front
+
+#9  megumi
+  Name      : Megu
+  FullName  : Megu Fushimi
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Mage
+  World     : CursedSorcery
+  Stats     : HP 721 | ATK 105 | DEF 15 | SPD 100
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : true
+  Image     : PlayerSprites/megumi/front
+
+#10  nobara
+  Name      : Nobaru
+  FullName  : Nobaru Kugino
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Mage
+  World     : CursedSorcery
+  Stats     : HP 721 | ATK 105 | DEF 15 | SPD 100
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : true
+  Image     : PlayerSprites/nobara/front
+
+#11  jotaro
+  Name      : Jotaru
+  FullName  : Jotaru Kuzo
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1526 | ATK 20.160000000000004 | DEF 40 | SPD 100
+  Cost      : 180
+  Basic     : nil
+  Ultimate  : Star Platinum: The World (x15)
+  Playable  : true
+  Image     : PlayerSprites/jotaro/front
+
+#12  dio
+  Name      : DIOS
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1526 | ATK 19.080000000000002 | DEF 40 | SPD 100
+  Cost      : 180
+  Basic     : nil
+  Ultimate  : Road Roller (x19)
+  Playable  : true
+  Image     : PlayerSprites/dio/front
+
+#13  josuke
+  Name      : Josuki
+  FullName  : Josuki Higashida
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1400 | ATK 18.18 | DEF 40 | SPD 100
+  Cost      : 160
+  Basic     : nil
+  Ultimate  : Restoration Breaker (x15)
+  Playable  : true
+  Image     : PlayerSprites/josuke/front
+
+#14  giorno
+  Name      : Gionno
+  FullName  : Gionno Giovani
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1456 | ATK 19.080000000000002 | DEF 40 | SPD 100
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Gold Experience Requiem (x15)
+  Playable  : true
+  Image     : PlayerSprites/giorno/front
+
+#15  jolyne
+  Name      : Joline
+  FullName  : Joline Kuzo
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1456 | ATK 18.72 | DEF 40 | SPD 100
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Stone Free Thread Web (x15)
+  Playable  : true
+  Image     : PlayerSprites/jolyne/front
+
+#16  bruno
+  Name      : Brono
+  FullName  : Brono Buccella
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1400 | ATK 17.82 | DEF 40 | SPD 100
+  Cost      : 160
+  Basic     : nil
+  Ultimate  : Zipper Ambush (x15)
+  Playable  : true
+  Image     : PlayerSprites/bruno/front
+
+#17  polnareff
+  Name      : Polnaro
+  FullName  : Jean Polnaro
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1344 | ATK 17.099999999999998 | DEF 40 | SPD 100
+  Cost      : 150
+  Basic     : nil
+  Ultimate  : Armor-Off Rapier Storm (x15)
+  Playable  : true
+  Image     : PlayerSprites/polnareff/front
+
+#18  kakyoin
+  Name      : Kakyo
+  FullName  : Noriyuki Kakyo
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1400 | ATK 16.740000000000002 | DEF 40 | SPD 100
+  Cost      : 160
+  Basic     : nil
+  Ultimate  : Emerald Splash Barrage (x15)
+  Playable  : true
+  Image     : PlayerSprites/kakyoin/front
+
+#19  okuyasu
+  Name      : Okuyama
+  FullName  : Okuyama Nijima
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1344 | ATK 17.64 | DEF 40 | SPD 100
+  Cost      : 150
+  Basic     : nil
+  Ultimate  : Spatial Erasure (x15)
+  Playable  : true
+  Image     : PlayerSprites/okuyasu/front
+
+#20  koichi
+  Name      : Koichiro
+  FullName  : Koichiro Hiro
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1344 | ATK 15.66 | DEF 40 | SPD 100
+  Cost      : 150
+  Basic     : nil
+  Ultimate  : 3 Freeze (x15)
+  Playable  : true
+  Image     : PlayerSprites/koichi/front
+
+#21  joseph
+  Name      : Josef
+  FullName  : Josef Jostar
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1400 | ATK 18.18 | DEF 40 | SPD 100
+  Cost      : 160
+  Basic     : nil
+  Ultimate  : Hamon Vine Snap (x15)
+  Playable  : true
+  Image     : PlayerSprites/joseph/front
+
+#22  diavolo
+  Name      : Diabolo
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1526 | ATK 19.62 | DEF 40 | SPD 100
+  Cost      : 180
+  Basic     : nil
+  Ultimate  : Time Erasure Strike (x15)
+  Playable  : true
+  Image     : PlayerSprites/diavolo/front
+
+#23  jotaro_p4
+  Name      : Jotaru P4
+  FullName  : Jotaru Kuzo · Part 4
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1568 | ATK 20.9 | DEF 46 | SPD 104
+  Cost      : 180
+  Basic     : nil
+  Ultimate  : Star Platinum: The World (x18)
+  Playable  : true
+  Image     : PlayerSprites/jotaro_p4/front
+
+#24  dio_world
+  Name      : DIOS World
+  FullName  : DIOS · The World
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1568 | ATK 19.36 | DEF 46 | SPD 104
+  Cost      : 180
+  Basic     : nil
+  Ultimate  : The World: Road Roller (x22)
+  Playable  : true
+  Image     : PlayerSprites/dio_world/front
+
+#25  dio_heaven
+  Name      : DIOS Heaven
+  FullName  : DIOS · Over Heaven
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1677 | ATK 21.060000000000002 | DEF 54 | SPD 110
+  Cost      : 200
+  Basic     : nil
+  Ultimate  : Over Heaven: Reality Overwrite (x27)
+  Playable  : true
+  Image     : PlayerSprites/dio_heaven/front
+
+#26  giorno_requiem
+  Name      : Gionno Requiem
+  FullName  : Gionno · Requiem
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Stand
+  World     : JoJo
+  Stats     : HP 1652 | ATK 21.96 | DEF 40 | SPD 100
+  Cost      : 180
+  Basic     : nil
+  Ultimate  : Gold Experience Requiem (x15)
+  Playable  : true
+  Image     : PlayerSprites/giorno_requiem/front
+
+#27  luffy_pre
+  Name      : Ruffi
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1425 | ATK 145.20000000000002 | DEF 55 | SPD 110
+  Cost      : 110
+  Basic     : Gum-Gum Pistol
+  Ultimate  : Gum-Gum Gatling (x2.4)
+  Playable  : true
+  Image     : PlayerSprites/luffy_pre/front
+
+#28  luffy_post
+  Name      : Ruffi 2Y
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1656 | ATK 187.5 | DEF 55 | SPD 110
+  Cost      : 130
+  Basic     : Haki Pistol
+  Ultimate  : Elephant Gun (x2.4)
+  Playable  : true
+  Image     : PlayerSprites/luffy_post/front
+
+#29  luffy_gear5
+  Name      : Ruffi G5
+  FullName  : Ruffi Gear 5
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1936 | ATK 245 | DEF 55 | SPD 115
+  Cost      : 160
+  Basic     : Rubber Punch
+  Ultimate  : Bajrang Gun (x2.4)
+  Playable  : true
+  Image     : PlayerSprites/luffy_gear5/front
+
+#30  jinbe
+  Name      : Jinbo
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1680 | ATK 181.25 | DEF 55 | SPD 102
+  Cost      : 120
+  Basic     : Fish-Man Karate
+  Ultimate  : Tidal Wall (x2.4)
+  Playable  : true
+  Image     : PlayerSprites/jinbe/front
+
+#31  zoro
+  Name      : Zolo
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Jumper
+  World     : OnePiece
+  Stats     : HP 1116 | ATK 122.4 | DEF 25 | SPD 120
+  Cost      : 140
+  Basic     : Three Sword Slash
+  Ultimate  : King of Hell (x2)
+  Playable  : true
+  Image     : PlayerSprites/zoro/front
+
+#32  sanji
+  Name      : Sanjo
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Jumper
+  World     : OnePiece
+  Stats     : HP 1047 | ATK 116.15 | DEF 25 | SPD 125
+  Cost      : 130
+  Basic     : Aerial Spin Kick
+  Ultimate  : Ifrit Jambe (x2)
+  Playable  : true
+  Image     : PlayerSprites/sanji/front
+
+#33  law
+  Name      : Lao
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Jumper
+  World     : OnePiece
+  Stats     : HP 1034 | ATK 111.1 | DEF 25 | SPD 115
+  Cost      : 130
+  Basic     : Air Slash
+  Ultimate  : ROOM (x2)
+  Playable  : true
+  Image     : PlayerSprites/law/front
+
+#34  chopper
+  Name      : Chobber
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Support
+  World     : OnePiece
+  Stats     : HP 819 | ATK 45 | DEF 20 | SPD 100
+  Cost      : 120
+  Basic     : Mint Heal
+  Ultimate  : Healing Circle (xnil)
+  Playable  : true
+  Image     : PlayerSprites/chopper/front
+
+#35  nami
+  Name      : Nemi
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Mage
+  World     : OnePiece
+  Stats     : HP 745 | ATK 109.18 | DEF 15 | SPD 100
+  Cost      : 140
+  Basic     : Zeus Bolt
+  Ultimate  : Thunderstorm (x3)
+  Playable  : true
+  Image     : PlayerSprites/nami/front
+
+#36  ace
+  Name      : Ase
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Mage
+  World     : OnePiece
+  Stats     : HP 840 | ATK 106.72 | DEF 15 | SPD 105
+  Cost      : 160
+  Basic     : Fire Fist
+  Ultimate  : Entei (x3)
+  Playable  : true
+  Image     : PlayerSprites/ace/front
+
+#37  robin
+  Name      : Robbin
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Mage
+  World     : OnePiece
+  Stats     : HP 760 | ATK 103.95 | DEF 15 | SPD 96
+  Cost      : 140
+  Basic     : Giant Palm
+  Ultimate  : Arm Barrage (x3)
+  Playable  : true
+  Image     : PlayerSprites/robin/front
+
+#38  blackbeard
+  Name      : Darkbeard
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Mage
+  World     : OnePiece
+  Stats     : HP 974 | ATK 131.07999999999998 | DEF 15 | SPD 88
+  Cost      : 170
+  Basic     : Dark Vortex
+  Ultimate  : Quake Vortex (x3)
+  Playable  : true
+  Image     : PlayerSprites/blackbeard/front
+
+#39  sung_jinwoo
+  Name      : Jin Sungho
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Jumper
+  World     : SoloLeveling
+  Stats     : HP 1247 | ATK 156 | DEF 36 | SPD 126
+  Cost      : 200
+  Basic     : Dual Dagger Slash
+  Ultimate  : Arise (x2)
+  Playable  : true
+  Image     : PlayerSprites/sung_jinwoo/front
+
+#40  sung_jinwoo_e
+  Name      : Jin Sungho E
+  FullName  : Jin Sungho (E-Rank)
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Jumper
+  World     : SoloLeveling
+  Stats     : HP 1024 | ATK 108 | DEF 18 | SPD 116
+  Cost      : 140
+  Basic     : Dagger Throw
+  Ultimate  : Arise (x2)
+  Playable  : true
+  Image     : PlayerSprites/sung_jinwoo_e/front
+
+#41  shadow_igris
+  Name      : Igrim
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : SoloLeveling
+  Stats     : HP 720 | ATK 76 | DEF 36 | SPD 112
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : PlayerSprites/shadow_igris/front
+
+#42  shadow_beru
+  Name      : Beruk
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Jumper
+  World     : SoloLeveling
+  Stats     : HP 480 | ATK 83 | DEF 20 | SPD 147
+  Cost      : 120
+  Basic     : nil
+  Ultimate  : nil (x2)
+  Playable  : false
+  Image     : PlayerSprites/shadow_beru/front
+
+#43  shadow_iron
+  Name      : Ironclad
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : SoloLeveling
+  Stats     : HP 1120 | ATK 61 | DEF 55 | SPD 84
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : PlayerSprites/shadow_iron/front
+
+#44  shadow_tusk
+  Name      : Tuskar
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Mage
+  World     : SoloLeveling
+  Stats     : HP 525 | ATK 72 | DEF 21 | SPD 92
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : false
+  Image     : PlayerSprites/shadow_tusk/front
+
+#45  shadow_tank
+  Name      : Tankor
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : SoloLeveling
+  Stats     : HP 895 | ATK 65 | DEF 40 | SPD 122
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : PlayerSprites/shadow_tank/front
+
+#46  goku
+  Name      : Gokun
+  Rarity    : Legendary
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1652 | ATK 99.64 | DEF 35 | SPD 118
+  Cost      : 130
+  Basic     : Straight Punch
+  Ultimate  : Spirit Bomb (x4.2)
+  Playable  : true
+  Image     : PlayerSprites/goku/front
+
+#47  vegeta
+  Name      : Begeta
+  Rarity    : Legendary
+  Element   : Water
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1652 | ATK 107.06 | DEF 35 | SPD 118
+  Cost      : 130
+  Basic     : Single Normal Strike
+  Ultimate  : Final Flash (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/vegeta/front
+
+#48  gohan
+  Name      : Gohon
+  Rarity    : Epic
+  Element   : Leaf
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1516 | ATK 95.7 | DEF 30 | SPD 118
+  Cost      : 120
+  Basic     : Single Normal Strike
+  Ultimate  : Masenko (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/gohan/front
+
+#49  piccolo
+  Name      : Piccolon
+  Rarity    : Epic
+  Element   : Leaf
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1614 | ATK 86.9 | DEF 30 | SPD 100
+  Cost      : 120
+  Basic     : Single Normal Strike
+  Ultimate  : Special Beam Cannon (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/piccolo/front
+
+#50  future-trunks
+  Name      : Future Tranks
+  Rarity    : Legendary
+  Element   : Water
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1652 | ATK 97.52000000000001 | DEF 35 | SPD 118
+  Cost      : 130
+  Basic     : Two Sword Slashes
+  Ultimate  : Burning Attack (x4.2)
+  Playable  : true
+  Image     : PlayerSprites/future-trunks/front
+
+#51  dende
+  Name      : Dendo
+  Rarity    : Rare
+  Element   : Leaf
+  Type/Class: Support
+  World     : DragonBall
+  Stats     : HP 748 | ATK 73 | DEF 25 | SPD 118
+  Cost      : 120
+  Basic     : Gentle Palm Light
+  Ultimate  : Healing Light (x2.6)
+  Playable  : true
+  Image     : PlayerSprites/dende/front
+
+#52  frieza
+  Name      : Freezo
+  Rarity    : Mythic
+  Element   : Dark
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1793 | ATK 121.25 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Two Sweeping Tail
+  Ultimate  : Death Ball (x4.2)
+  Playable  : true
+  Image     : PlayerSprites/frieza/front
+
+#53  cell
+  Name      : Cello
+  Rarity    : Legendary
+  Element   : Leaf
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1738 | ATK 117.6 | DEF 35 | SPD 100
+  Cost      : 130
+  Basic     : Single Normal Strike
+  Ultimate  : Solar Kamehameha (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/cell/front
+
+#54  majin-buu
+  Name      : Majin Bubu
+  Rarity    : Epic
+  Element   : Fire
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1678 | ATK 85.1 | DEF 30 | SPD 100
+  Cost      : 120
+  Basic     : Single Normal Strike
+  Ultimate  : Majin Blast (x3.6)
+  Playable  : true
+  Image     : PlayerSprites/majin-buu/front
+
+#55  broly
+  Name      : Brolo
+  Rarity    : Mythic
+  Element   : Fire
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1964 | ATK 109 | DEF 40 | SPD 100
+  Cost      : 140
+  Basic     : Single Normal Strike
+  Ultimate  : Gigantic Roar (x4.2)
+  Playable  : true
+  Image     : PlayerSprites/broly/front
+
+#56  beerus
+  Name      : Bearus
+  Rarity    : Mythic
+  Element   : Dark
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1793 | ATK 95 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Single Normal Strike
+  Ultimate  : Hakai (x6)
+  Playable  : true
+  Image     : PlayerSprites/beerus/front
+
+#57  krillin
+  Name      : Kurilo
+  Rarity    : Rare
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1188 | ATK 91.80000000000001 | DEF 25 | SPD 118
+  Cost      : 110
+  Basic     : Two Kicks
+  Ultimate  : Destructo Disc (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/krillin/front
+
+#58  goku-super-saiyan
+  Name      : Gokun SS
+  FullName  : Gokun Super
+  Rarity    : Mythic
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1793 | ATK 116.25 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Super Saiyan Hook
+  Ultimate  : Instant Transmission Kamehameha (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/goku-super-saiyan/front
+
+#59  goku-ultra-instinct
+  Name      : Gokun UI
+  FullName  : Gokun Ultra
+  Rarity    : Secret
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1920 | ATK 116.64000000000001 | DEF 45 | SPD 118
+  Cost      : 160
+  Basic     : Instinct Counterpunch
+  Ultimate  : Ultra Instinct Counter-Rush (x3.8)
+  Playable  : true
+  Image     : PlayerSprites/goku-ultra-instinct/front
+
+#60  vegeta-blue
+  Name      : Begeta Blue
+  Rarity    : Mythic
+  Element   : Water
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1942 | ATK 128.75 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Single Normal Strike
+  Ultimate  : Final Flash: Blue (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/vegeta-blue/front
+
+#61  gohan-ssj2
+  Name      : Gohon SS2
+  FullName  : Gohon Super 2
+  Rarity    : Mythic
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1793 | ATK 121.25 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Single Normal Strike
+  Ultimate  : Father-Son Kamehameha (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/gohan-ssj2/front
+
+#62  golden-frieza
+  Name      : Golden Freezo
+  Rarity    : Mythic
+  Element   : Dark
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1942 | ATK 133.75 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Sweeping Tail Strikes
+  Ultimate  : Golden Death Ball (x4.2)
+  Playable  : true
+  Image     : PlayerSprites/golden-frieza/front
+
+#63  perfect-cell
+  Name      : Perfect Cello
+  Rarity    : Mythic
+  Element   : Leaf
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1889 | ATK 129.92000000000002 | DEF 40 | SPD 100
+  Cost      : 140
+  Basic     : Single Normal Strike
+  Ultimate  : Perfect Kamehameha (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/perfect-cell/front
+
+#64  kid-buu
+  Name      : Kid Bubu
+  Rarity    : Mythic
+  Element   : Dark
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1793 | ATK 116.25 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Single Normal Strike
+  Ultimate  : Planet Burst (x3.6)
+  Playable  : true
+  Image     : PlayerSprites/kid-buu/front
+
+#65  broly-full-power
+  Name      : Brolo Max
+  FullName  : Brolo Full Power
+  Rarity    : Mythic
+  Element   : Fire
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1942 | ATK 131.89 | DEF 40 | SPD 100
+  Cost      : 140
+  Basic     : Single Normal Strike
+  Ultimate  : Omega Blaster (x4.2)
+  Playable  : true
+  Image     : PlayerSprites/broly-full-power/front
+
+#66  goku-ssj2
+  Name      : Gokun SS2
+  FullName  : Gokun Super 2
+  Rarity    : Mythic
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1793 | ATK 120 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Lightning-Quick One-Two
+  Ultimate  : Super Saiyan 2 Rush (x4)
+  Playable  : true
+  Image     : PlayerSprites/goku-ssj2/front
+
+#67  goku-ssj3
+  Name      : Gokun SS3
+  FullName  : Gokun Super 3
+  Rarity    : Mythic
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1942 | ATK 121.25 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Heavy Driving Punch
+  Ultimate  : Dragon Fist (x3.8)
+  Playable  : true
+  Image     : PlayerSprites/goku-ssj3/front
+
+#68  goku-god
+  Name      : Gokun God
+  FullName  : Gokun Super God
+  Rarity    : Mythic
+  Element   : Fire
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1793 | ATK 113.75 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : God Ki Palm
+  Ultimate  : God Kamehameha (x4.25)
+  Playable  : true
+  Image     : PlayerSprites/goku-god/front
+
+#69  goku-blue
+  Name      : Gokun Blue
+  FullName  : Gokun Super Blue
+  Rarity    : Mythic
+  Element   : Water
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1942 | ATK 118.75 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Blue Rush Strike
+  Ultimate  : Kaio-ken Kamehameha (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/goku-blue/front
+
+#70  goku-ui-sign
+  Name      : Gokun UI Sign
+  FullName  : Gokun Ultra Sign
+  Rarity    : Mythic
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1793 | ATK 118.75 | DEF 40 | SPD 118
+  Cost      : 140
+  Basic     : Instinct Palm Strike
+  Ultimate  : Gliding Kamehameha (x3.4)
+  Playable  : true
+  Image     : PlayerSprites/goku-ui-sign/front
+
+#71  saibaman
+  Name      : Saibaling
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 540 | ATK 42 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_saibaman
+
+#72  frieza_scout
+  Name      : Freezo Scout
+  FullName  : Freezo Force Scout
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 770 | ATK 58 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_frieza_scout
+
+#73  cell_junior
+  Name      : Cello Jr.
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1000 | ATK 74 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_cell_junior
+
+#74  yakon
+  Name      : Yakom
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1230 | ATK 90 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_yakon
+
+#75  fly_head
+  Name      : Fly Head
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 540 | ATK 42 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_fly_head
+
+#76  finger_bearer
+  Name      : Finger Bearer
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 770 | ATK 58 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_finger_bearer
+
+#77  centipede_curse
+  Name      : Centipede Curse
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1000 | ATK 74 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_centipede_curse
+
+#78  sewer_curse
+  Name      : Sewer Curse
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1230 | ATK 90 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_sewer_curse
+
+#79  buggy_deckhand
+  Name      : Clown Deckhand
+  FullName  : Clown Pirates Deckhand
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 540 | ATK 42 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_buggy_deckhand
+
+#80  alvida_raider
+  Name      : Mace Raider
+  FullName  : Mace Pirates Raider
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 770 | ATK 58 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_alvida_raider
+
+#81  arlong_raider
+  Name      : Shark Fish-Man
+  FullName  : Shark Pirates Fish-Man
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1000 | ATK 74 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_arlong_raider
+
+#82  blackbeard_lookout
+  Name      : Darkbeard Lookout
+  FullName  : Darkbeard Pirates Lookout
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1230 | ATK 90 | DEF 20 | SPD 86
+  Cost      : 100
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : RosterLive_Front_blackbeard_lookout
+
+#83  shoko
+  Name      : Shiko
+  FullName  : Shiko Iera
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Support
+  World     : CursedSorcery
+  Stats     : HP 803 | ATK 40 | DEF 20 | SPD 100
+  Cost      : 130
+  Basic     : nil
+  Ultimate  : nil (xnil)
+  Playable  : true
+  Image     : PlayerSprites/shoko/front
+
+#84  sukuna_1
+  Name      : Sukuro I
+  FullName  : Sukuro · 1 Finger
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1646 | ATK 164.01999999999998 | DEF 59 | SPD 110
+  Cost      : 130
+  Basic     : nil
+  Ultimate  : Cursed Cleave (x2.62)
+  Playable  : true
+  Image     : PlayerSprites/sukuna_1/front
+
+#85  sukuna_2
+  Name      : Sukuro II
+  FullName  : Sukuro · 5 Fingers
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1751 | ATK 168.54000000000002 | DEF 65 | SPD 113
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : Cursed Cleave (x2.84)
+  Playable  : true
+  Image     : PlayerSprites/sukuna_2/front
+
+#86  sukuna_3
+  Name      : Sukuro III
+  FullName  : Sukuro · 10 Fingers
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1872 | ATK 182 | DEF 72 | SPD 116
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : Cursed Cleave (x3.06)
+  Playable  : true
+  Image     : PlayerSprites/sukuna_3/front
+
+#87  sukuna_complete
+  Name      : Sukuro Complete
+  FullName  : Sukuro · Complete Form
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 2137 | ATK 225.77 | DEF 79 | SPD 119
+  Cost      : 160
+  Basic     : nil
+  Ultimate  : Malefic Shrine (x3.28)
+  Playable  : true
+  Image     : PlayerSprites/sukuna_complete/front
+
+#88  gojo_unbound
+  Name      : Gojin Six Eyes
+  FullName  : Gojin · Six Eyes
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Mage
+  World     : CursedSorcery
+  Stats     : HP 863 | ATK 137.74 | DEF 27 | SPD 108
+  Cost      : 170
+  Basic     : Azure Pulse
+  Ultimate  : Hollow Purple (x3.7)
+  Playable  : true
+  Image     : PlayerSprites/gojo_unbound/front
+
+#89  ichiga_human
+  Name      : Ichiga · Human
+  Rarity    : Rare
+  Element   : Light
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 800 | ATK 63 | DEF 24 | SPD 104
+  Cost      : 120
+  Basic     : Street Combo
+  Ultimate  : Soul Badge (x2)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_human/front
+
+#90  ichiga_fullbring
+  Name      : Ichiga · Fullbring
+  Rarity    : Epic
+  Element   : Light
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1250 | ATK 82 | DEF 30 | SPD 111
+  Cost      : 120
+  Basic     : Badge Blade Slash
+  Ultimate  : Full Release (x2.2)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_fullbring/front
+
+#91  ichiga_fullbring_x
+  Name      : Ichiga · Fullbring Complete
+  Rarity    : Legendary
+  Element   : Light
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1200 | ATK 87 | DEF 32 | SPD 118
+  Cost      : 120
+  Basic     : Armoured Blade Combo
+  Ultimate  : Absolute Bring (x2.5)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_fullbring_x/front
+
+#92  ichiga_restored
+  Name      : Ichiga · Restored Bankai
+  Rarity    : Mythic
+  Element   : Dark
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1800 | ATK 102 | DEF 40 | SPD 125
+  Cost      : 120
+  Basic     : Restored Katana Slash
+  Ultimate  : Black & White Moon Fang (x2.9)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_restored/front
+
+#93  ichiga
+  Name      : Ichiga · Substitute
+  Rarity    : Legendary
+  Element   : Dark
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1150 | ATK 82 | DEF 30 | SPD 111
+  Cost      : 120
+  Basic     : Cleaver Chop
+  Ultimate  : BANKAI (x2.4)
+  Playable  : true
+  Image     : PlayerSprites/ichiga/front
+
+#94  ichiga_bankai
+  Name      : Ichiga · Bankai
+  Rarity    : Legendary
+  Element   : Dark
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1150 | ATK 90 | DEF 30 | SPD 118
+  Cost      : 120
+  Basic     : Katana Rush
+  Ultimate  : Heaven Splitter (x2.6)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_bankai/front
+
+#95  ichiga_visored
+  Name      : Ichiga · Masked
+  Rarity    : Mythic
+  Element   : Dark
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1700 | ATK 106 | DEF 38 | SPD 125
+  Cost      : 120
+  Basic     : Masked Slash
+  Ultimate  : Hollow Moon Fang Cross (x3)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_visored/front
+
+#96  ichiga_inner
+  Name      : Ichiga · Inner Hollow
+  Rarity    : Mythic
+  Element   : Dark
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1650 | ATK 109 | DEF 36 | SPD 132
+  Cost      : 120
+  Basic     : Chain Slash
+  Ultimate  : Instinct Overdrive (x3.1)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_inner/front
+
+#97  ichiga_vasto
+  Name      : Ichiga · Vasto Lord
+  Rarity    : Mythic
+  Element   : Dark
+  Type/Class: Tank
+  World     : Bleach
+  Stats     : HP 2300 | ATK 87 | DEF 55 | SPD 139
+  Cost      : 100
+  Basic     : Hollow Claw
+  Ultimate  : Grand Hollow Getsuga (x3.2)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_vasto/front
+
+#98  ichiga_mugetsu
+  Name      : Ichiga · Final Moon
+  Rarity    : Secret
+  Element   : Dark
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1950 | ATK 106 | DEF 48 | SPD 146
+  Cost      : 120
+  Basic     : Dark Armblade
+  Ultimate  : Moonless (x3.6)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_mugetsu/front
+
+#99  ichiga_true
+  Name      : Ichiga · True Blades
+  Rarity    : Mythic
+  Element   : Light
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 1750 | ATK 106 | DEF 40 | SPD 132
+  Cost      : 120
+  Basic     : Twin Blade Combo
+  Ultimate  : Moon Fang Cross (x3.1)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_true/front
+
+#100  ichiga_true_bankai
+  Name      : Ichiga · True Bankai
+  Rarity    : Secret
+  Element   : Light
+  Type/Class: Jumper
+  World     : Bleach
+  Stats     : HP 2050 | ATK 107 | DEF 52 | SPD 153
+  Cost      : 120
+  Basic     : Twin Cleaver Combo
+  Ultimate  : Final Fang (x3.8)
+  Playable  : true
+  Image     : PlayerSprites/ichiga_true_bankai/front
+
+#101  yamamoto
+  Name      : Yamamoto
+  Rarity    : Mythic
+  Element   : Fire
+  Type/Class: Tank
+  World     : Bleach
+  Stats     : HP 1550 | ATK 103 | DEF 35 | SPD 110
+  Cost      : 100
+  Basic     : Ryujin Jakka
+  Ultimate  : Zanka no Tachi - North (x2.65)
+  Playable  : true
+  Image     : PlayerSprites/yamamoto/front
+
+#102  reborn
+  Name      : Reborn
+  Rarity    : Exclusive
+  Element   : Light
+  Type/Class: Tank
+  World     : Reborn
+  Stats     : HP 1320 | ATK 101 | DEF 37 | SPD 129
+  Cost      : 100
+  Basic     : Jab
+  Ultimate  : Finishing Punch (x1.85)
+  Playable  : true
+  Image     : PlayerSprites/reborn/front
+
+#103  reborn_shiny
+  Name      : Reborn Shiny
+  Rarity    : Exclusive
+  Element   : Light
+  Type/Class: Tank
+  World     : Reborn
+  Stats     : HP 1320 | ATK 101 | DEF 37 | SPD 129
+  Cost      : 100
+  Basic     : Jab
+  Ultimate  : Finishing Punch (x1.85)
+  Playable  : true
+  Image     : PlayerSprites/reborn_shiny/front
+
+#104  blob_small
+  Name      : Small Curse
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : nil
+  Stats     : HP 260 | ATK 22 | DEF 10 | SPD 90
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (xnil)
+  Playable  : false
+  Image     : RosterLive_Front_blob_small
+
+#105  blob_big
+  Name      : Big Curse
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : nil
+  Stats     : HP 1300 | ATK 60 | DEF 40 | SPD 60
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (xnil)
+  Playable  : false
+  Image     : RosterLive_Front_blob_big
+
+#106  blob_boss
+  Name      : Curse King
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : nil
+  Stats     : HP 5200 | ATK 110 | DEF 60 | SPD 45
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (xnil)
+  Playable  : false
+  Image     : RosterLive_Front_blob_boss
+
+#107  recruit_chrome
+  Name      : Chromo
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Mage
+  World     : Guests
+  Stats     : HP 665 | ATK 95 | DEF 15 | SPD 100
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : Pressure Flask (x1.55)
+  Playable  : true
+  Image     : PlayerSprites/recruit_chrome/front
+
+#108  recruit_tanjiro_kamado
+  Name      : Tanjuro Kamada
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Jumper
+  World     : Guests
+  Stats     : HP 855 | ATK 104 | DEF 25 | SPD 120
+  Cost      : 120
+  Basic     : nil
+  Ultimate  : Water Step (x1.55)
+  Playable  : true
+  Image     : PlayerSprites/recruit_tanjiro_kamado/front
+
+#109  recruit_tamaki_kotatsu
+  Name      : Tamako Kotatsu
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Jumper
+  World     : Guests
+  Stats     : HP 855 | ATK 104 | DEF 25 | SPD 120
+  Cost      : 120
+  Basic     : nil
+  Ultimate  : Ember Leap (x1.55)
+  Playable  : true
+  Image     : PlayerSprites/recruit_tamaki_kotatsu/front
+
+#110  recruit_senku_ishigami
+  Name      : Magno Swing
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Mage
+  World     : Guests
+  Stats     : HP 665 | ATK 95 | DEF 15 | SPD 100
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : Fireball Pitch (x1.55)
+  Playable  : true
+  Image     : PlayerSprites/recruit_senku_ishigami/front
+
+#111  recruit_ami_mizuno_sailor_mercury
+  Name      : Juvio Lokser
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Support
+  World     : Guests
+  Stats     : HP 713 | ATK 36 | DEF 20 | SPD 100
+  Cost      : 120
+  Basic     : nil
+  Ultimate  : Rain Veil (x1.55)
+  Playable  : true
+  Image     : PlayerSprites/recruit_ami_mizuno_sailor_mercury/front
+
+#112  recruit_ritsu_kageyama
+  Name      : Ritsu Kageyamo
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Mage
+  World     : Guests
+  Stats     : HP 707 | ATK 102 | DEF 15 | SPD 100
+  Cost      : 150
+  Basic     : nil
+  Ultimate  : Pressure Wave (x1.7)
+  Playable  : true
+  Image     : PlayerSprites/recruit_ritsu_kageyama/front
+
+#113  recruit_kuroko_shirai
+  Name      : Heiro
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Jumper
+  World     : Guests
+  Stats     : HP 909 | ATK 112 | DEF 25 | SPD 120
+  Cost      : 130
+  Basic     : nil
+  Ultimate  : Shadow Dash (x1.7)
+  Playable  : true
+  Image     : PlayerSprites/recruit_kuroko_shirai/front
+
+#114  recruit_maomao
+  Name      : Maomeo
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Support
+  World     : Guests
+  Stats     : HP 758 | ATK 39 | DEF 20 | SPD 100
+  Cost      : 130
+  Basic     : nil
+  Ultimate  : Herbal Remedy (x1.7)
+  Playable  : true
+  Image     : PlayerSprites/recruit_maomao/front
+
+#115  recruit_shikamaru_nara
+  Name      : Shikamaro Naru
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Support
+  World     : Guests
+  Stats     : HP 758 | ATK 39 | DEF 20 | SPD 100
+  Cost      : 130
+  Basic     : nil
+  Ultimate  : Shadow Pin (x1.7)
+  Playable  : true
+  Image     : PlayerSprites/recruit_shikamaru_nara/front
+
+#116  recruit_maki_oze
+  Name      : Maki Ozena
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Support
+  World     : Guests
+  Stats     : HP 802 | ATK 42 | DEF 20 | SPD 100
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : Ember Ward (x1.85)
+  Playable  : true
+  Image     : PlayerSprites/recruit_maki_oze/front
+
+#117  recruit_haku
+  Name      : Hako
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Mage
+  World     : Guests
+  Stats     : HP 749 | ATK 109 | DEF 15 | SPD 100
+  Cost      : 160
+  Basic     : nil
+  Ultimate  : Ice Shard Fan (x1.85)
+  Playable  : true
+  Image     : PlayerSprites/recruit_haku/front
+
+#118  recruit_winry_rockbell
+  Name      : Winri Rockbelle
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Support
+  World     : Guests
+  Stats     : HP 802 | ATK 42 | DEF 20 | SPD 100
+  Cost      : 140
+  Basic     : nil
+  Ultimate  : Field Repairs (x1.85)
+  Playable  : true
+  Image     : PlayerSprites/recruit_winry_rockbell/front
+
+#119  ben
+  Name      : Ben
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 105
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Omnitrix Activation (x1)
+  Playable  : true
+  Image     : PlayerSprites/ben/front
+
+#120  ben_feedback
+  Name      : Feedback
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Mage
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 103
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Circuit Discharge (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_feedback/front
+
+#121  ben_swampfire
+  Name      : Swampfire
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Mage
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 97
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Wildfire Surge (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_swampfire/front
+
+#122  ben_big_chill
+  Name      : Big Chill
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Mage
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 112
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Cryo Veil (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_big_chill/front
+
+#123  ben_diamondhead
+  Name      : Diamondhead
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 93
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Prism Barrage (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_diamondhead/front
+
+#124  ben_xlr8
+  Name      : XLR8
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 162
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Velocity Break (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_xlr8/front
+
+#125  ben_overflow
+  Name      : Overflow
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Mage
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 94
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Pressure Cannon (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_overflow/front
+
+#126  ben_humungousaur
+  Name      : Humungousaur
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 84
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Seismic Slam (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_humungousaur/front
+
+#127  ben_grey_matter
+  Name      : Grey Matter
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Mage
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 115
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Calculated Strike (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_grey_matter/front
+
+#128  ben_upgrade
+  Name      : Upgrade
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 106
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : System Override (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_upgrade/front
+
+#129  ben_jetray
+  Name      : Jetray
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Mage
+  World     : Omnitrix
+  Stats     : HP 1540 | ATK 108 | DEF 44 | SPD 128
+  Cost      : 170
+  Basic     : nil
+  Ultimate  : Neuroshock Wave (x1.8)
+  Playable  : false
+  Image     : PlayerSprites/ben_jetray/front
+
+#130  monster_fly_head
+  Name      : Fly Head
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 540 | ATK 42 | DEF 20 | SPD 86
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#131  monster_rainbow_dragon
+  Name      : Rainbow Dragon
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1008 | ATK 122.88 | DEF 25 | SPD 130
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2)
+  Playable  : false
+  Image     : n/a
+
+#132  monster_smallpox_deity
+  Name      : Smallpox Deity
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 791 | ATK 117.60000000000001 | DEF 15 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : false
+  Image     : n/a
+
+#133  monster_dagon
+  Name      : Dagon
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 826 | ATK 129.92 | DEF 15 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : false
+  Image     : n/a
+
+#134  monster_kung_fu_dugong
+  Name      : Kung-Fu Dugong
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 540 | ATK 42 | DEF 20 | SPD 86
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#135  monster_momoo
+  Name      : Momoo
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1680 | ATK 181.25 | DEF 55 | SPD 102
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#136  monster_lord_coast
+  Name      : Lord of the Coast
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 974 | ATK 131.07999999999998 | DEF 15 | SPD 88
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : false
+  Image     : n/a
+
+#137  monster_surume
+  Name      : Surume
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1936 | ATK 245 | DEF 55 | SPD 115
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#138  monster_tower_gray
+  Name      : Tower of Gray
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : JoJo
+  Stats     : HP 1344 | ATK 15.66 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x15)
+  Playable  : false
+  Image     : n/a
+
+#139  monster_dark_blue_moon
+  Name      : Dark Blue Moon
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : JoJo
+  Stats     : HP 1344 | ATK 17.099999999999998 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x15)
+  Playable  : false
+  Image     : n/a
+
+#140  monster_high_priestess
+  Name      : High Priestess
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : JoJo
+  Stats     : HP 1400 | ATK 18.18 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x15)
+  Playable  : false
+  Image     : n/a
+
+#141  monster_cream
+  Name      : Cream
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : JoJo
+  Stats     : HP 1526 | ATK 19.080000000000002 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x19)
+  Playable  : false
+  Image     : n/a
+
+#142  monster_yakon
+  Name      : Yakon
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1230 | ATK 90 | DEF 20 | SPD 86
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#143  monster_tambourine
+  Name      : Tambourine
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1614 | ATK 86.9 | DEF 30 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3.4)
+  Playable  : false
+  Image     : n/a
+
+#144  monster_hirudegarn
+  Name      : Hirudegarn
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1738 | ATK 117.6 | DEF 35 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3.4)
+  Playable  : false
+  Image     : n/a
+
+#145  monster_great_ape
+  Name      : Great Ape
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1964 | ATK 109 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x4.2)
+  Playable  : false
+  Image     : n/a
+
+#146  monster_ice_bear
+  Name      : Ice Bear
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : SoloLeveling
+  Stats     : HP 1120 | ATK 61 | DEF 55 | SPD 84
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#147  monster_kasaka
+  Name      : Kasaka
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : SoloLeveling
+  Stats     : HP 525 | ATK 72 | DEF 21 | SPD 92
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : false
+  Image     : n/a
+
+#148  monster_dungeon_spider
+  Name      : Giant Dungeon Spider
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : SoloLeveling
+  Stats     : HP 895 | ATK 65 | DEF 40 | SPD 122
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#149  monster_ant_king
+  Name      : Ant King
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : SoloLeveling
+  Stats     : HP 720 | ATK 76 | DEF 36 | SPD 112
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#150  monster_world_boss_1
+  Name      : Shukako
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 1646 | ATK 164.01999999999998 | DEF 59 | SPD 110
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.62)
+  Playable  : false
+  Image     : n/a
+
+#151  monster_world_boss_2
+  Name      : Matatabo
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 1615 | ATK 169.60000000000002 | DEF 55 | SPD 105
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#152  monster_world_boss_3
+  Name      : Isobo
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 1008 | ATK 122.88 | DEF 25 | SPD 130
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2)
+  Playable  : false
+  Image     : n/a
+
+#153  monster_world_boss_4
+  Name      : Songoro
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 826 | ATK 129.92 | DEF 15 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : false
+  Image     : n/a
+
+#154  monster_world_boss_5
+  Name      : Kokuro
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 1526 | ATK 19.080000000000002 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x19)
+  Playable  : false
+  Image     : n/a
+
+#155  monster_world_boss_6
+  Name      : Saikan
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 1526 | ATK 19.62 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x15)
+  Playable  : false
+  Image     : n/a
+
+#156  monster_world_boss_7
+  Name      : Chomai
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 974 | ATK 131.07999999999998 | DEF 15 | SPD 88
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : false
+  Image     : n/a
+
+#157  monster_world_boss_8
+  Name      : Gyuko
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 1936 | ATK 245 | DEF 55 | SPD 115
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#158  monster_world_boss_9
+  Name      : Kurana
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 1738 | ATK 117.6 | DEF 35 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3.4)
+  Playable  : false
+  Image     : n/a
+
+#159  monster_world_boss_10
+  Name      : Jubiro
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : Enemies
+  Stats     : HP 1920 | ATK 116.64000000000001 | DEF 45 | SPD 118
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3.8)
+  Playable  : false
+  Image     : n/a
+
+#160  monster_ko_guy
+  Name      : Ko-Guy
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 1008 | ATK 122.88 | DEF 25 | SPD 130
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2)
+  Playable  : false
+  Image     : n/a
+
+#161  monster_kuchisake_onna
+  Name      : Kuchisake-Onna
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : CursedSorcery
+  Stats     : HP 791 | ATK 117.60000000000001 | DEF 15 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3)
+  Playable  : false
+  Image     : n/a
+
+#162  monster_fighting_fish
+  Name      : Fighting Fish
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1034 | ATK 111.1 | DEF 25 | SPD 115
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2)
+  Playable  : false
+  Image     : n/a
+
+#163  monster_bananawani
+  Name      : Bananawani
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : OnePiece
+  Stats     : HP 1656 | ATK 187.5 | DEF 55 | SPD 110
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.4)
+  Playable  : false
+  Image     : n/a
+
+#164  monster_ebony_devil
+  Name      : Ebony Devil
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : JoJo
+  Stats     : HP 1526 | ATK 20.160000000000004 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x15)
+  Playable  : false
+  Image     : n/a
+
+#165  monster_death_thirteen
+  Name      : Death Thirteen
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : JoJo
+  Stats     : HP 1526 | ATK 19.62 | DEF 40 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x15)
+  Playable  : false
+  Image     : n/a
+
+#166  monster_inoshikacho
+  Name      : Inoshikacho
+  Rarity    : nil
+  Element   : Light
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1188 | ATK 91.80000000000001 | DEF 25 | SPD 118
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3.4)
+  Playable  : false
+  Image     : n/a
+
+#167  monster_buyon
+  Name      : Buyon
+  Rarity    : nil
+  Element   : Fire
+  Type/Class: Tank
+  World     : DragonBall
+  Stats     : HP 1678 | ATK 85.1 | DEF 30 | SPD 100
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x3.6)
+  Playable  : false
+  Image     : n/a
+
+#168  hollow_armored
+  Name      : Armoured Hollow
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : Bleach
+  Stats     : HP 1300 | ATK 95 | DEF 40 | SPD 90
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.2)
+  Playable  : false
+  Image     : n/a
+
+#169  hollow_frost
+  Name      : Frost Hollow
+  Rarity    : nil
+  Element   : Water
+  Type/Class: Tank
+  World     : Bleach
+  Stats     : HP 1100 | ATK 108 | DEF 30 | SPD 115
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.2)
+  Playable  : false
+  Image     : n/a
+
+#170  hollow_shell_giant
+  Name      : Shell Giant
+  Rarity    : nil
+  Element   : Dark
+  Type/Class: Tank
+  World     : Bleach
+  Stats     : HP 2400 | ATK 120 | DEF 55 | SPD 70
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.2)
+  Playable  : false
+  Image     : n/a
+
+#171  hollow_hive_queen
+  Name      : Hive Queen
+  Rarity    : nil
+  Element   : Leaf
+  Type/Class: Tank
+  World     : Bleach
+  Stats     : HP 2600 | ATK 165 | DEF 60 | SPD 95
+  Cost      : nil
+  Basic     : nil
+  Ultimate  : nil (x2.6)
+  Playable  : false
+  Image     : n/a
+
+[2] GEAR  (106)
+------------------------------------------------------------
+#1  anubis_sword
+  Name    : Anubis Sword
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 14)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#2  archaeologist_shades
+  Name    : Archaeologist Shades
+  Slot    : accessory
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 23)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#3  beetle_brooch
+  Name    : Beetle Brooch
+  Slot    : accessory
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 30)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#4  captain_coat
+  Name    : Captain's Coat
+  Slot    : armor
+  World   : 2
+  Icon    : n/a  (atlas LegacyItems, cell 5)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#5  clima_tact
+  Name    : Clima-Rod
+  Slot    : weapon
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 21)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#6  cloud_scarf
+  Name    : Cloud Scarf
+  Slot    : armor
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 15)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#7  cursed_blade
+  Name    : Cursed Blade
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas LegacyItems, cell 1)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#8  cursed_gauntlet
+  Name    : Cursed Gauntlet
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 11)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#9  cursed_scarf
+  Name    : Cursed Scarf
+  Slot    : armor
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 26)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#10  cursed_talisman
+  Name    : Cursed Talisman
+  Slot    : accessory
+  World   : 1
+  Icon    : n/a  (atlas LegacyItems, cell 3)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#11  cursed_vambrace
+  Name    : Cursed Vambrace
+  Slot    : armor
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 12)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#12  db_dragon-radar
+  Name    : Orb Radar
+  Slot    : accessory
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 12)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#13  db_ki-gauntlet
+  Name    : Ki Gauntlet
+  Slot    : weapon
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 3)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#14  db_piccolo-cape
+  Name    : Piccolon Cape
+  Slot    : armor
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 7)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#15  db_potara
+  Name    : Potaro Earrings
+  Slot    : accessory
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 10)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#16  db_power-pole
+  Name    : Power Pole
+  Slot    : weapon
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 1)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#17  db_saiyan-armor
+  Name    : Saiyo Armor
+  Slot    : armor
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 5)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#18  db_scout-vest
+  Name    : Scout Vest
+  Slot    : armor
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 8)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#19  db_scouter
+  Name    : Scouter
+  Slot    : accessory
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 9)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#20  db_senzu-pouch
+  Name    : Senzo Pouch
+  Slot    : accessory
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 11)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#21  db_training-club
+  Name    : Training Club
+  Slot    : weapon
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 4)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#22  db_trunks-sword
+  Name    : Tranks Sword
+  Slot    : weapon
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 2)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#23  db_weighted-gi
+  Name    : Weighted Gi
+  Slot    : armor
+  World   : 4
+  Icon    : n/a  (atlas Items, cell 6)
+  How to get:
+    - Dragon Orbs Raid · 4-1
+    - Dragon Orbs Raid · 4-2
+    - Dragon Orbs Raid · 4-3
+    - Dragon Orbs Raid · 4-4
+    - Dragon Orbs Raid · 4-5
+    - Dragon Orbs Raid · 4-6
+    - World Boss bonus · Legendary only
+
+#24  dev_fys
+  Name    : F*CKYOUSMART
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  MainStat: atk
+  MainRange: 99999 - 99999
+  Perk    : hp 99999%
+  Perk2   : def 999999%
+  Bonus   : crit 999999%
+  Bonus   : critDmg 999999%
+  Bonus   : lifesteal 999999%
+  Bonus   : mineral 30%
+  Sub     : none
+  NOTE    : DEV ONLY
+  Icon    : rbxassetid://139598358742072  (atlas DevGear, cell 1)
+  How to get:
+    - No active battle drop
+
+#25  diamond_gauntlet
+  Name    : Crazed Diamond Gauntlet
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 18)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#26  dio_knives
+  Name    : DIOS' Knives
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 16)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#27  dragon_bone
+  Name    : Dragon-Bone
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 4)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#28  emerald_buckle
+  Name    : Emerald Buckle
+  Slot    : accessory
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 32)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#29  fire_bead_bracelet
+  Name    : Fire Bead Bracelet
+  Slot    : accessory
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 22)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#30  gakuran_coat
+  Name    : Gakuran Coat
+  Slot    : armor
+  World   : 3
+  Icon    : n/a  (atlas LegacyItems, cell 8)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#31  gem_launcher
+  Name    : Gem Launcher
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 15)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#32  gold_beetle_guard
+  Name    : Golden Life Guard
+  Slot    : armor
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 21)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#33  golden_sash
+  Name    : Golden Sash
+  Slot    : accessory
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 14)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#34  hamon_gloves
+  Name    : Ripple Gloves
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas LegacyItems, cell 7)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#35  hand_glove
+  Name    : The Grasp Glove
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 19)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#36  hermit_whip
+  Name    : Hermit Violet Whip
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 22)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#37  ifrit_boot
+  Name    : Ifrit Boot
+  Slot    : armor
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 18)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#38  inverted_spear
+  Name    : Inverse Heaven Spear
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 1)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#39  jujutsu_uniform
+  Name    : Sorcery Uniform
+  Slot    : armor
+  World   : 1
+  Icon    : n/a  (atlas LegacyItems, cell 2)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#40  karate_obi
+  Name    : Karate Obi
+  Slot    : accessory
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 16)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#41  limitless_blindfold
+  Name    : Boundless Blindfold
+  Slot    : accessory
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 25)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#42  log_pose
+  Name    : Log Compass
+  Slot    : accessory
+  World   : 2
+  Icon    : n/a  (atlas LegacyItems, cell 6)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#43  mask_charm
+  Name    : Stone Mask Charm
+  Slot    : accessory
+  World   : 3
+  Icon    : n/a  (atlas LegacyItems, cell 9)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#44  medic_satchel
+  Name    : Medic Satchel
+  Slot    : accessory
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 20)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#45  pirate_cutlass
+  Name    : Pirate Cutlass
+  Slot    : weapon
+  World   : 2
+  Icon    : n/a  (atlas LegacyItems, cell 4)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#46  playful_cloud
+  Name    : Prankster Cloud
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 3)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#47  purple_gauntlet
+  Name    : Purple Gauntlet
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 29)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#48  quake_ring
+  Name    : Quake Ring
+  Slot    : accessory
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 24)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#49  ratio_blade
+  Name    : Ratio Blade
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 10)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#50  resonance_hammer
+  Name    : Resonance Hammer
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 7)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#51  resonance_nails
+  Name    : Resonance Nails
+  Slot    : accessory
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 8)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#52  silver_rapier
+  Name    : Silver Charger Rapier
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 13)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#53  slaughter_demon
+  Name    : Slayer Demon Blade
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 5)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#54  split_soul_katana
+  Name    : Soulsplit Katana
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 2)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#55  spotted_cap
+  Name    : Spotted Cap
+  Slot    : armor
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 19)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#56  star_gauntlet
+  Name    : Star Platina Gauntlet
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 17)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#57  stardust_chain
+  Name    : Stardust Chain
+  Slot    : armor
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 31)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#58  straw_hat
+  Name    : Straw Hat
+  Slot    : armor
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 13)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#59  talisman_spear
+  Name    : Talisman Spear
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 27)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#60  thousand_mile_chain
+  Name    : Thousand-League Chain
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 6)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#61  thread_bracer
+  Name    : Stone Freedom Bracer
+  Slot    : armor
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 24)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#62  three_sword_harness
+  Name    : Three-Sword Harness
+  Slot    : weapon
+  World   : 2
+  Icon    : n/a  (atlas OnePiece, cell 17)
+  How to get:
+    - Grand Pirates Raid · 2-1
+    - Grand Pirates Raid · 2-2
+    - Grand Pirates Raid · 2-3
+    - Grand Pirates Raid · 2-4
+    - Grand Pirates Raid · 2-5
+    - Grand Pirates Raid · 2-6
+    - World Boss bonus · Legendary only
+
+#63  wb_acid_mantle
+  Name    : Acid Mantle
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 6
+  Perk    : lifesteal 7%
+  Icon    : n/a  (atlas BossPerkGear, cell 1)
+  How to get:
+    - No active battle drop
+
+#64  wb_blue_flame_claw
+  Name    : Blue Flame Claw
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 2
+  Perk    : critDmg 20%
+  Icon    : n/a  (atlas BossPerkGear, cell 5)
+  How to get:
+    - No active battle drop
+
+#65  wb_chomei_accessory
+  Name    : Red-Eye Wing Brooch
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 7
+  MainStat: critDmg
+  MainRange: 132 - 132
+  Perk    : lifesteal 13%
+  Perk2   : mineral 13%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 21)
+  How to get:
+    - World Boss · Chomai
+
+#66  wb_chomei_armor
+  Name    : Amberwing Shellplate
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 7
+  MainStat: hp
+  MainRange: 220 - 220
+  Perk    : def 88%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 20)
+  How to get:
+    - World Boss · Chomai
+
+#67  wb_chomei_weapon
+  Name    : Beetle Horn Glaive
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 7
+  MainStat: atk
+  MainRange: 220 - 220
+  Perk    : crit 74%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 19)
+  How to get:
+    - World Boss · Chomai
+
+#68  wb_coral_shell
+  Name    : Coral Shell Guard
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 3
+  Perk    : lifesteal 5%
+  Icon    : n/a  (atlas BossPerkGear, cell 2)
+  How to get:
+    - No active battle drop
+
+#69  wb_gyuki_accessory
+  Name    : Tentacle-Knot Seal
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 8
+  MainStat: critDmg
+  MainRange: 180 - 180
+  Perk    : lifesteal 18%
+  Perk2   : mineral 16%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 24)
+  How to get:
+    - World Boss · Gyuko
+
+#70  wb_gyuki_armor
+  Name    : Broken-Horn Oxplate
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 8
+  MainStat: hp
+  MainRange: 300 - 300
+  Perk    : def 120%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 23)
+  How to get:
+    - World Boss · Gyuko
+
+#71  wb_gyuki_weapon
+  Name    : Ink Sucker Gauntlet
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 8
+  MainStat: atk
+  MainRange: 300 - 300
+  Perk    : crit 82%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 22)
+  How to get:
+    - World Boss · Gyuko
+
+#72  wb_ink_fang
+  Name    : Ink Fang Blade
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 8
+  Perk    : critDmg 32%
+  Icon    : n/a  (atlas BossPerkGear, cell 6)
+  How to get:
+    - No active battle drop
+
+#73  wb_isobu_accessory
+  Name    : Coral Eye Seal
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 3
+  MainStat: critDmg
+  MainRange: 72 - 72
+  Perk    : lifesteal 7%
+  Perk2   : mineral 7%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 9)
+  How to get:
+    - World Boss · Isobo
+
+#74  wb_isobu_armor
+  Name    : Three-Spine Shellplate
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 3
+  MainStat: hp
+  MainRange: 120 - 120
+  Perk    : def 48%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 8)
+  How to get:
+    - World Boss · Isobo
+
+#75  wb_isobu_weapon
+  Name    : Coral Carapace Mace
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 3
+  MainStat: atk
+  MainRange: 120 - 120
+  Perk    : crit 54%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 7)
+  How to get:
+    - World Boss · Isobo
+
+#76  wb_kokuo_accessory
+  Name    : Five-Tip Steam Seal
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 5
+  MainStat: critDmg
+  MainRange: 96 - 96
+  Perk    : lifesteal 10%
+  Perk2   : mineral 10%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 15)
+  How to get:
+    - World Boss · Kokuro
+
+#77  wb_kokuo_armor
+  Name    : Ivory Hornplate
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 5
+  MainStat: hp
+  MainRange: 160 - 160
+  Perk    : def 64%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 14)
+  How to get:
+    - World Boss · Kokuro
+
+#78  wb_kokuo_weapon
+  Name    : Steam Horn Pike
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 5
+  MainStat: atk
+  MainRange: 160 - 160
+  Perk    : crit 62%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 13)
+  How to get:
+    - World Boss · Kokuro
+
+#79  wb_kurama_accessory
+  Name    : Nine-Lobed Foxfire Crest
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 9
+  MainStat: critDmg
+  MainRange: 216 - 216
+  Perk    : lifesteal 22%
+  Perk2   : mineral 20%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 27)
+  How to get:
+    - World Boss · Kurana
+
+#80  wb_kurama_armor
+  Name    : Ninefold Fox Mantle
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 9
+  MainStat: hp
+  MainRange: 360 - 360
+  Perk    : def 144%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 26)
+  How to get:
+    - World Boss · Kurana
+
+#81  wb_kurama_weapon
+  Name    : Blackmark Fox Fang
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 9
+  MainStat: atk
+  MainRange: 360 - 360
+  Perk    : crit 86%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 25)
+  How to get:
+    - World Boss · Kurana
+
+#82  wb_lava_staff
+  Name    : Lava Staff
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 4
+  Perk    : crit 7%
+  Icon    : n/a  (atlas BossPerkGear, cell 7)
+  How to get:
+    - No active battle drop
+
+#83  wb_matatabi_accessory
+  Name    : Twin-Eye Flame Charm
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 2
+  MainStat: critDmg
+  MainRange: 66 - 66
+  Perk    : lifesteal 6%
+  Perk2   : mineral 6%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 6)
+  How to get:
+    - World Boss · Matatabo
+
+#84  wb_matatabi_armor
+  Name    : Bakeneko Hood
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 2
+  MainStat: hp
+  MainRange: 110 - 110
+  Perk    : def 44%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 5)
+  How to get:
+    - World Boss · Matatabo
+
+#85  wb_matatabi_weapon
+  Name    : Twinflame Claws
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 2
+  MainStat: atk
+  MainRange: 110 - 110
+  Perk    : crit 52%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 4)
+  How to get:
+    - World Boss · Matatabo
+
+#86  wb_nine_tails_cloak
+  Name    : Ninefold Fox Cloak
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 9
+  Perk    : lifesteal 9%
+  Icon    : n/a  (atlas BossPerkGear, cell 3)
+  How to get:
+    - No active battle drop
+
+#87  wb_saiken_accessory
+  Name    : Six-Ring Acid Vial
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 6
+  MainStat: critDmg
+  MainRange: 114 - 114
+  Perk    : lifesteal 11%
+  Perk2   : mineral 11%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 18)
+  How to get:
+    - World Boss · Saikan
+
+#88  wb_saiken_armor
+  Name    : Pearl Slug Mantle
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 6
+  MainStat: hp
+  MainRange: 190 - 190
+  Perk    : def 76%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 17)
+  How to get:
+    - World Boss · Saikan
+
+#89  wb_saiken_weapon
+  Name    : Caustic Bubble Wand
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 6
+  MainStat: atk
+  MainRange: 190 - 190
+  Perk    : crit 68%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 16)
+  How to get:
+    - World Boss · Saikan
+
+#90  wb_sand_gourd
+  Name    : Sand Gourd
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 1
+  Perk    : mineral 8%
+  Icon    : n/a  (atlas BossPerkGear, cell 4)
+  How to get:
+    - No active battle drop
+
+#91  wb_seven_wings
+  Name    : Seven Wings
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 7
+  Perk    : crit 9%
+  Icon    : n/a  (atlas BossPerkGear, cell 8)
+  How to get:
+    - No active battle drop
+
+#92  wb_shukaku_accessory
+  Name    : Sand-Seal Gourd
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 1
+  MainStat: critDmg
+  MainRange: 60 - 60
+  Perk    : lifesteal 6%
+  Perk2   : mineral 6%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 3)
+  How to get:
+    - World Boss · Shukako
+
+#93  wb_shukaku_armor
+  Name    : Tanuki Dune Guard
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 1
+  MainStat: hp
+  MainRange: 100 - 100
+  Perk    : def 40%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 2)
+  How to get:
+    - World Boss · Shukako
+
+#94  wb_shukaku_weapon
+  Name    : Dune Claw Gauntlet
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 1
+  MainStat: atk
+  MainRange: 100 - 100
+  Perk    : crit 50%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 1)
+  How to get:
+    - World Boss · Shukako
+
+#95  wb_son_goku_accessory
+  Name    : Volcanic Horn Seal
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 4
+  MainStat: critDmg
+  MainRange: 78 - 78
+  Perk    : lifesteal 8%
+  Perk2   : mineral 8%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 12)
+  How to get:
+    - World Boss · Songoro
+
+#96  wb_son_goku_armor
+  Name    : Apefur Warplate
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 4
+  MainStat: hp
+  MainRange: 130 - 130
+  Perk    : def 52%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 11)
+  How to get:
+    - World Boss · Songoro
+
+#97  wb_son_goku_weapon
+  Name    : Lava Horn Knuckles
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 4
+  MainStat: atk
+  MainRange: 130 - 130
+  Perk    : crit 56%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 10)
+  How to get:
+    - World Boss · Songoro
+
+#98  wb_steam_horn
+  Name    : Steam Horn
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 5
+  Perk    : mineral 11%
+  Icon    : n/a  (atlas BossPerkGear, cell 9)
+  How to get:
+    - No active battle drop
+
+#99  wb_ten_tails_accessory
+  Name    : Concentric Eye Relic
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 10
+  MainStat: critDmg
+  MainRange: 240 - 240
+  Perk    : lifesteal 24%
+  Perk2   : mineral 24%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 30)
+  How to get:
+    - World Boss · Jubiro
+
+#100  wb_ten_tails_armor
+  Name    : Jubiro Huskplate
+  Slot    : armor
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 10
+  MainStat: hp
+  MainRange: 400 - 400
+  Perk    : def 160%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 29)
+  How to get:
+    - World Boss · Jubiro
+
+#101  wb_ten_tails_weapon
+  Name    : Husk Thornblade
+  Slot    : weapon
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 10
+  MainStat: atk
+  MainRange: 400 - 400
+  Perk    : crit 90%
+  Sub     : none
+  Icon    : rbxassetid://72277277655496  (atlas WorldBossGear, cell 28)
+  How to get:
+    - World Boss · Jubiro
+
+#102  wb_truth_orb
+  Name    : Truth-Seeking Orb
+  Slot    : accessory
+  World   : 0
+  Rarity  : Exclusive
+  WorldBoss: 10
+  Perk    : mineral 15%
+  Icon    : n/a  (atlas BossPerkGear, cell 10)
+  How to get:
+    - No active battle drop
+
+#103  world_fist
+  Name    : Time-Stop Fist
+  Slot    : weapon
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 20)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+#104  wrapped_cleaver
+  Name    : Wrapped Cleaver
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 28)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+
+#105  yuta_katana
+  Name    : Yuto's Katana
+  Slot    : weapon
+  World   : 1
+  Icon    : n/a  (atlas Items, cell 9)
+  How to get:
+    - Cursed Arts Raid · 1-1
+    - Cursed Arts Raid · 1-2
+    - Cursed Arts Raid · 1-3
+    - Cursed Arts Raid · 1-4
+    - Cursed Arts Raid · 1-5
+    - Cursed Arts Raid · 1-6
+    - World Boss bonus · Legendary only
+    - GamePass / Starter Pack
+
+#106  zipper_cuff
+  Name    : Zipper Fingers Cuff
+  Slot    : armor
+  World   : 3
+  Icon    : n/a  (atlas Items, cell 23)
+  How to get:
+    - Bizarre Stands Raid · 3-1
+    - Bizarre Stands Raid · 3-2
+    - Bizarre Stands Raid · 3-3
+    - Bizarre Stands Raid · 3-4
+    - Bizarre Stands Raid · 3-5
+    - Bizarre Stands Raid · 3-6
+    - World Boss bonus · Legendary only
+
+[3] MATERIALS  (66)
+------------------------------------------------------------
+#1  arrow_shard
+  Name   : Arrow Shard
+  Rarity : 2
+  World  : 3
+  Icon   : n/a  (atlas LegacyItems, cell 18)
+
+#2  awakened_core
+  Name   : Awakened Core
+  Rarity : 3
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 6)
+
+#3  binding_scroll
+  Name   : Binding Scroll
+  Rarity : 2
+  World  : 1
+  Icon   : n/a  (atlas Items, cell 35)
+
+#4  black_wing_feather
+  Name   : Black Wing Feather
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 9)
+
+#5  crystal_orb_fragment
+  Name   : Crystal Orb Fragment
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 10)
+
+#6  cursed_core
+  Name   : Cursed Core
+  Rarity : 2
+  World  : 1
+  Icon   : n/a  (atlas LegacyItems, cell 12)
+
+#7  cursed_gem
+  Name   : Cursed Gem
+  Rarity : 1
+  World  : 1
+  Icon   : n/a  (atlas Items, cell 36)
+
+#8  cursed_shard
+  Name   : Cursed Shard
+  Rarity : 1
+  World  : 1
+  Icon   : n/a  (atlas LegacyItems, cell 11)
+
+#9  dawn_cloud
+  Name   : Dawn Cloud
+  Rarity : 2
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 5)
+
+#10  db_dragon-ball-1-star
+  Name   : Dragon Orb 1-Star
+  Rarity : 3
+  World  : 4
+  Icon   : n/a  (atlas DragonBalls, cell 1)
+
+#11  db_dragon-ball-2-star
+  Name   : Dragon Orb 2-Star
+  Rarity : 3
+  World  : 4
+  Icon   : n/a  (atlas DragonBalls, cell 2)
+
+#12  db_dragon-ball-3-star
+  Name   : Dragon Orb 3-Star
+  Rarity : 3
+  World  : 4
+  Icon   : n/a  (atlas DragonBalls, cell 3)
+
+#13  db_dragon-ball-4-star
+  Name   : Dragon Orb 4-Star
+  Rarity : 3
+  World  : 4
+  Icon   : n/a  (atlas DragonBalls, cell 4)
+
+#14  db_dragon-ball-5-star
+  Name   : Dragon Orb 5-Star
+  Rarity : 3
+  World  : 4
+  Icon   : n/a  (atlas DragonBalls, cell 5)
+
+#15  db_dragon-ball-6-star
+  Name   : Dragon Orb 6-Star
+  Rarity : 3
+  World  : 4
+  Icon   : n/a  (atlas DragonBalls, cell 6)
+
+#16  db_dragon-ball-7-star
+  Name   : Dragon Orb 7-Star
+  Rarity : 3
+  World  : 4
+  Icon   : n/a  (atlas DragonBalls, cell 7)
+
+#17  db_focus-crystal
+  Name   : Focus Crystal
+  Rarity : 2
+  World  : 4
+  Icon   : n/a  (atlas Items, cell 16)
+
+#18  db_god-ki-core
+  Name   : God Ki Core
+  Rarity : 2
+  World  : 4
+  Icon   : n/a  (atlas Items, cell 14)
+
+#19  db_golden-core
+  Name   : Golden Core
+  Rarity : 2
+  World  : 4
+  Icon   : n/a  (atlas Items, cell 17)
+
+#20  db_legendary-ki
+  Name   : Legendary Ki
+  Rarity : 2
+  World  : 4
+  Icon   : n/a  (atlas Items, cell 20)
+
+#21  db_majin-seal
+  Name   : Majin Seal
+  Rarity : 2
+  World  : 4
+  Icon   : n/a  (atlas Items, cell 19)
+
+#22  db_perfect-cell-core
+  Name   : Perfect Cello Core
+  Rarity : 2
+  World  : 4
+  Icon   : n/a  (atlas Items, cell 18)
+
+#23  db_saiyan-spark
+  Name   : Saiyo Spark
+  Rarity : 2
+  World  : 4
+  Icon   : n/a  (atlas Items, cell 13)
+
+#24  db_ultra-instinct-shard
+  Name   : Ultra Sign Shard
+  Rarity : 2
+  World  : 4
+  Icon   : n/a  (atlas Items, cell 15)
+
+#25  drum_of_liberation
+  Name   : Liberation Drum
+  Rarity : 3
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 4)
+
+#26  element_trial
+  Name   : Element Trial
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 16)
+
+#27  evo_crystal
+  Name   : Evolution Crystal
+  Rarity : 2
+  World  : nil
+  Icon   : n/a  (atlas LegacyItems, cell 10)
+
+#28  fruit_essence
+  Name   : Demon Fruit Essence
+  Rarity : 3
+  World  : 2
+  Icon   : n/a  (atlas LegacyItems, cell 16)
+
+#29  gate_essence
+  Name   : Blue Gate Essence
+  Rarity : 2
+  World  : nil
+  Icon   : n/a  (atlas Items, cell nil)
+
+#30  gojo_eye
+  Name   : Gojin Eye
+  Rarity : 3
+  World  : 1
+  Icon   : n/a  (atlas Items, cell 34)
+
+#31  haki_shard
+  Name   : Hakki Shard
+  Rarity : 2
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 2)
+
+#32  hollow_hole_core
+  Name   : Hollow Hole Core
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 5)
+
+#33  hollow_mask
+  Name   : Hollow Mask
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 7)
+
+#34  ifrit_ember
+  Name   : Ifrit Ember
+  Rarity : 2
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 9)
+
+#35  jotaro_cap
+  Name   : Jotaru Part 4 Cap
+  Rarity : 2
+  World  : 3
+  Icon   : n/a  (atlas Items, cell 38)
+
+#36  mask_fragment
+  Name   : Stone Mask Fragment
+  Rarity : 1
+  World  : 3
+  Icon   : n/a  (atlas LegacyItems, cell 17)
+
+#37  mint_blossom
+  Name   : Mint Blossom
+  Rarity : 1
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 11)
+
+#38  monarch_shard
+  Name   : Monarch Shard
+  Rarity : 3
+  World  : nil
+  Icon   : n/a  (atlas Items, cell nil)
+
+#39  moon_fang_core
+  Name   : Moon Fang Core
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 8)
+
+#40  old_blade_shard
+  Name   : Old Blade Shard
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 14)
+
+#41  pirate_doubloon
+  Name   : Pirate Doubloon
+  Rarity : 2
+  World  : 2
+  Icon   : n/a  (atlas LegacyItems, cell 15)
+
+#42  reishi_coin
+  Name   : Reishi Coin
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 11)
+
+#43  release_scroll
+  Name   : Release Scroll
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 6)
+
+#44  requiem_arrow
+  Name   : Requiem Arrow
+  Rarity : 3
+  World  : 3
+  Icon   : n/a  (atlas Items, cell 37)
+
+#45  requiem_core
+  Name   : Requiem Core
+  Rarity : 3
+  World  : 3
+  Icon   : n/a  (atlas LegacyItems, cell 19)
+
+#46  room_core
+  Name   : Op-Room Core
+  Rarity : 2
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 10)
+
+#47  sea_map_fragment
+  Name   : Sea Map Fragment
+  Rarity : 1
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 3)
+
+#48  sea_shard
+  Name   : Sea Prism Shard
+  Rarity : 1
+  World  : 2
+  Icon   : n/a  (atlas LegacyItems, cell 14)
+
+#49  seastone_chunk
+  Name   : Seastone Chunk
+  Rarity : 1
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 7)
+
+#50  silver_cross
+  Name   : Silver Cross
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 4)
+
+#51  skull_badge
+  Name   : Skull Badge
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 13)
+
+#52  soul_candy
+  Name   : Soul Candy
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 2)
+
+#53  special_seal
+  Name   : Special Grade Seal
+  Rarity : 3
+  World  : 1
+  Icon   : n/a  (atlas LegacyItems, cell 13)
+
+#54  spirit_ribbon
+  Name   : Spirit Ribbon
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 12)
+
+#55  spirit_shard
+  Name   : Spirit Shard
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 1)
+
+#56  storm_pearl
+  Name   : Storm Pearl
+  Rarity : 2
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 12)
+
+#57  story_book
+  Name   : Story Book
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 15)
+
+#58  sukuna_finger
+  Name   : Sukuro Finger
+  Rarity : 3
+  World  : 1
+  Icon   : n/a  (atlas SukunaRelic, cell 1)
+
+#59  sword_fragment
+  Name   : Sword Fragment
+  Rarity : nil
+  World  : 5
+  Icon   : n/a  (atlas SpiritItems, cell 3)
+
+#60  sword_ore
+  Name   : Sword Ore
+  Rarity : 1
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 8)
+
+#61  training_band
+  Name   : Training Band
+  Rarity : 1
+  World  : 2
+  Icon   : n/a  (atlas OnePiece, cell 1)
+
+#62  vampire_mask
+  Name   : Vampire Mask
+  Rarity : 3
+  World  : 3
+  Icon   : n/a  (atlas Items, cell 40)
+
+#63  world_watch
+  Name   : Time-Stop Watch
+  Rarity : 2
+  World  : 3
+  Icon   : n/a  (atlas Items, cell 39)
+
+#64  xp_star_rainbow
+  Name   : Rainbow Star
+  Rarity : 4
+  World  : nil
+  Icon   : n/a  (atlas XpStars, cell 3)
+
+#65  xp_star_red
+  Name   : Red Star
+  Rarity : 3
+  World  : nil
+  Icon   : n/a  (atlas XpStars, cell 2)
+
+#66  xp_star_yellow
+  Name   : Yellow Star
+  Rarity : 1
+  World  : nil
+  Icon   : n/a  (atlas XpStars, cell 1)
+
+[4] DAMAGE TYPES / COMBAT RULES
+------------------------------------------------------------
+Crit      : โอกาสติดคริจาก stat 'crit' (%), ตัวคูณจาก 'critDmg' (%)
+            ค่าจริงทั้งหมดอยู่ใน BalanceConfig.Damage ด้านล่าง
+Effective : ธาตุได้เปรียบ/เสียเปรียบ (element advantage)
+            กฎธาตุอยู่ใน ElementTags / ElementTrials ด้านล่าง
+Lifesteal : ฟื้น HP เป็น % ของดาเมจที่ทำได้
+Mineral   : ค่าแร่ธาตุ (ใช้ deploy/อัปเกรด) - ค่าลบ = ลด
+
+-- StatCalculator.SpecialStats --
+    crit = true
+    critDmg = true
+    lifesteal = true
+    mineral = true
+
+-- BalanceConfig.Damage --
+    critChance = 0.1
+    critMult = 1.8
+    defenseK = 100
+    variance = 0.06
+
+-- BalanceConfig.DotTick / Knockback --
+  DotTick   = 0.5
+  Knockback =     distance = 55
+    hpRatio = 0.12
+
+-- ElementTags (Client) --
+    BADGE:
+      Dark = 8
+      Fire = 11
+      Leaf = 9
+      Light = 7
+      Water = 10
+    counterOf = function: 0xed3f3700dab740f9
+    counters = function: 0x4626b45987c924cb
+    enemyElements = function: 0x5f74d97fc39533f8
+    pill = function: 0x4f1726945f7a201d
+    strip = function: 0x46f4a4072c29e3bb
+
+-- ElementTrials (Config) --
+    Drop:
+      element-1 = 0.01
+      element-2 = 0.05
+      element-3 = 0.1
+    DropUnit = ichiga
+    Order:
+      1 = element-1
+      2 = element-2
+      3 = element-3
+    Requires:
+      element-2 = element-1
+      element-3 = element-2
+    Rules:
+      baseDirect = 0.05
+      baseDot = 0.5
+      baseShielded = 0
+      bleed = 1
+      boost:
+        yamamoto = 2
+      burn = 2
+      directMult = 0.05
+      element = Fire
+      elementMult = 1.5
+    Titles:
+      1 = Armoured Nest
+      2 = Frost Den
+      3 = Garganta Core
+    addStages = function: 0x7860f5c4dcf24b81
+
+-- RaidConfig.GearRarity --
+    1:
+      color = 0.705882, 0.705882, 0.745098
+      key = Common
+      main:
+        1 = 3
+        2 = 5
+    2:
+      color = 0.313726, 0.627451, 1
+      key = Rare
+      main:
+        1 = 6
+        2 = 9
+    3:
+      color = 0.72549, 0.392157, 1
+      key = Epic
+      main:
+        1 = 10
+        2 = 14
+    4:
+      color = 1, 0.784314, 0.235294
+      key = Legendary
+      main:
+        1 = 15
+        2 = 20
+    5:
+      color = 1, 0.313726, 0.784314
+      exclusive = true
+      key = Exclusive
+      main:
+        1 = 22
+        2 = 28
+
+-- RaidConfig.SubStats --
+    1:
+      1 = atk
+      2 = 16
+    2:
+      1 = hp
+      2 = 16
+    3:
+      1 = def
+      2 = 16
+    4:
+      1 = atkFlat
+      2 = 10
+    5:
+      1 = hpFlat
+      2 = 10
+    6:
+      1 = defFlat
+      2 = 10
+    7:
+      1 = crit
+      2 = 14
+    8:
+      1 = mineral
+      2 = 14
+
+-- RaidConfig.GearSlots --
+    accessory:
+      label = Accessory
+      stat = def
+    armor:
+      label = Armor
+      stat = hp
+    weapon:
+      label = Weapon
+      stat = atk
+
+============================================================
+ END OF DUMP
+============================================================

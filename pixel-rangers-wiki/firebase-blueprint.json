@@ -1,0 +1,504 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private authenticated player profile metadata.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "createdAt", "updatedAt"]
+    },
+    "UserTracker": {
+      "title": "UserTracker",
+      "description": "Player personal wiki bookmarks and redeemed promo codes.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "redeemedCodes": {
+          "type": "array",
+          "description": "Bounded list of redeemed promo code IDs (max 50)."
+        },
+        "bookmarkedIds": {
+          "type": "array",
+          "description": "Bounded list of bookmarked unit or gear IDs (max 50)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "redeemedCodes", "bookmarkedIds", "updatedAt"]
+    },
+    "WikiUnit": {
+      "title": "WikiUnit",
+      "description": "Playable Pixel Rangers unit database entry.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "rarity": {
+          "type": "string",
+          "enum": ["Exclusive", "Secret", "Mythic", "Legendary", "Epic", "Rare", "Common"]
+        },
+        "element": {
+          "type": "string",
+          "enum": ["Flame", "Nature", "Water", "Dark", "Light"]
+        },
+        "role": {
+          "type": "string",
+          "enum": ["DPS", "Support", "Hybrid"]
+        },
+        "attackType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "deployCost": {
+          "type": "number"
+        },
+        "maxDps": {
+          "type": "number"
+        },
+        "baseDmg": {
+          "type": "number"
+        },
+        "spa": {
+          "type": "number"
+        },
+        "range": {
+          "type": "number"
+        },
+        "tier": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "obtainment": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "passiveName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "passiveDesc": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "title",
+        "rarity",
+        "element",
+        "role",
+        "attackType",
+        "deployCost",
+        "maxDps",
+        "baseDmg",
+        "spa",
+        "range",
+        "tier",
+        "obtainment",
+        "passiveName",
+        "passiveDesc",
+        "updatedAt"
+      ]
+    },
+    "WikiGear": {
+      "title": "WikiGear",
+      "description": "Equipment, weapons, armor, and relics in Pixel Rangers.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "slot": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "rarity": {
+          "type": "string",
+          "enum": ["Exclusive", "Secret", "Mythic", "Legendary", "Epic", "Rare", "Common"]
+        },
+        "primaryStat": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "secondaryStat": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "passiveEffect": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "slot",
+        "rarity",
+        "primaryStat",
+        "secondaryStat",
+        "passiveEffect",
+        "source",
+        "updatedAt"
+      ]
+    },
+    "WikiItem": {
+      "title": "WikiItem",
+      "description": "Crafting materials, evolution items, and currencies.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "rarity": {
+          "type": "string",
+          "enum": ["Exclusive", "Secret", "Mythic", "Legendary", "Epic", "Rare", "Common"]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320
+        },
+        "dropLocation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "stackCap": {
+          "type": "number"
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "rarity",
+        "description",
+        "dropLocation",
+        "stackCap",
+        "updatedAt"
+      ]
+    },
+    "WikiCode": {
+      "title": "WikiCode",
+      "description": "Active or expired promo redemption code.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "code": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 32
+        },
+        "rewards": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Active", "Expired"]
+        },
+        "requirement": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "addedDate": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "code", "rewards", "status", "requirement", "addedDate", "updatedAt"]
+    },
+    "WikiSubtabs": {
+      "title": "WikiSubtabs",
+      "description": "Admin-configurable sub-tabs for Gear slots and Item categories.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "gearSlots": {
+          "type": "array",
+          "description": "Bounded list of Gear sub-tabs (1..20 entries)."
+        },
+        "itemCategories": {
+          "type": "array",
+          "description": "Bounded list of Item sub-tabs (1..20 entries)."
+        },
+        "showWorldBossGear": {
+          "type": "boolean",
+          "description": "Controls whether World Boss gear entries are visible to regular users."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "gearSlots", "itemCategories", "updatedAt"]
+    },
+    "WikiTierlistConfig": {
+      "title": "WikiTierlistConfig",
+      "description": "Admin-configurable tierlist bars with labels and colors.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "rows": {
+          "type": "array",
+          "description": "Ordered list of tierlist bar definitions (1..25 entries)."
+        },
+        "unitOrder": {
+          "type": "array",
+          "description": "Optional ordered list of unit IDs for custom slot placement within tier rows (max 300)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "rows", "updatedAt"]
+    },
+    "WikiBannerConfig": {
+      "title": "WikiBannerConfig",
+      "description": "Admin-customizable homepage hero banner image, title, and subtitle.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "imageUrl": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "subtitle": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "imageUrl", "title", "updatedAt"]
+    },
+    "WikiEvolution": {
+      "title": "WikiEvolution",
+      "description": "Directed Evolution link between two Pixel Rangers units with optional material, unit, cost, and condition requirements.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "fromUnitId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "toUnitId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "materials": {
+          "type": "array",
+          "description": "Bounded list of required materials (max 12)."
+        },
+        "requiredUnitIds": {
+          "type": "array",
+          "description": "Bounded list of co-required unit IDs (max 10)."
+        },
+        "cost": {
+          "type": "number"
+        },
+        "condition": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "fromUnitId", "toUnitId", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile isolated to the owning user."
+    },
+    "/users/{userId}/tracker/{trackerId}": {
+      "schema": { "$ref": "#/entities/UserTracker" },
+      "description": "User's personal redeemed codes and bookmarked wiki entries."
+    },
+    "/wiki_units/{unitId}": {
+      "schema": { "$ref": "#/entities/WikiUnit" },
+      "description": "Publicly readable Pixel Rangers units catalog; admin-only writes."
+    },
+    "/wiki_gear/{gearId}": {
+      "schema": { "$ref": "#/entities/WikiGear" },
+      "description": "Publicly readable Pixel Rangers gear catalog; admin-only writes."
+    },
+    "/wiki_items/{itemId}": {
+      "schema": { "$ref": "#/entities/WikiItem" },
+      "description": "Publicly readable Pixel Rangers items and materials catalog; admin-only writes."
+    },
+    "/wiki_codes/{codeId}": {
+      "schema": { "$ref": "#/entities/WikiCode" },
+      "description": "Publicly readable Pixel Rangers promo codes; admin-only writes."
+    },
+    "/wiki_settings/{settingId}": {
+      "schema": { "$ref": "#/entities/WikiSubtabs" },
+      "description": "Publicly readable wiki sub-tab configuration; admin-only writes."
+    },
+    "/wiki_tier_config/{configId}": {
+      "schema": { "$ref": "#/entities/WikiTierlistConfig" },
+      "description": "Publicly readable tierlist bar configuration; admin-only writes."
+    },
+    "/wiki_banner/{bannerId}": {
+      "schema": { "$ref": "#/entities/WikiBannerConfig" },
+      "description": "Publicly readable homepage hero banner configuration; admin-only writes."
+    },
+    "/wiki_evolutions/{evolutionId}": {
+      "schema": { "$ref": "#/entities/WikiEvolution" },
+      "description": "Publicly readable unit evolution links and requirements; admin-only writes."
+    }
+  }
+}
