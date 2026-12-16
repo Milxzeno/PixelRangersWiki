@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pixel-rangers-wiki.vercel.app/sitemap.xml
