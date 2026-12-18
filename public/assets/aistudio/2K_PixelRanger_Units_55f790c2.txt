@@ -1,0 +1,2771 @@
+==================================================
+2K PIXEL RANGER · FULL UNIT DATABASE
+==================================================
+Place: 81530008908818
+Generated: 2026-12-18 15:21:45
+Total Units: 171
+
+--------------------------------------------------
+[UNIT] Itaru Yamadori
+  ID        = itadori
+  Name      = Itaru
+  World     = CursedSorcery
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1535  ATK = 153.4  DEF = 55
+  Speed     = 105  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Divergent Fist
+    [1] Combo (passive) — Every 5 hits: one hit deals x2.5.
+    [2] War Cry (deploy) — On deploy: every ally gets +10% ATK for 6s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+
+--------------------------------------------------
+[UNIT] Kenji Nanase
+  ID        = nanami
+  Name      = Nanase
+  World     = CursedSorcery
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1535  ATK = 140.8  DEF = 50
+  Speed     = 105  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Ratio 7:3
+    [1] Weak Point (passive) — x1.7 damage to enemies above 70% HP.
+    [2] Iron Wall (deploy) — On deploy: gets a 20% max-HP barrier and 20% less damage for 6s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+
+--------------------------------------------------
+[UNIT] Mahiro
+  ID        = mahito
+  Name      = Mahiro
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Tank
+  Playable  = true
+  HP        = 1615  ATK = 169.60000000000002  DEF = 55
+  Speed     = 105  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Soul Reshape
+    [1] Convert (passive) — An enemy it finishes fights for us for 8s at 50% power.
+    [2] Regen (passive) — Heals 2% max HP a second when not hit for 3s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    PowerTune: 0.88
+
+--------------------------------------------------
+[UNIT] Mako Zenya
+  ID        = maki
+  Name      = Mako
+  World     = CursedSorcery
+  Element   = Leaf
+  Class     = Jumper
+  Playable  = true
+  HP        = 963  ATK = 113.85  DEF = 25
+  Speed     = 120  Range = 260
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Heavenly Restriction
+    [1] Focus (deploy) — +20% crit chance and +50% crit damage.
+    [2] Dodge (passive) — Dodges one hit every 8s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    PowerTune: 1.37
+
+--------------------------------------------------
+[UNIT] Tobi Fushimi
+  ID        = toji
+  Name      = Tobi
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1008  ATK = 122.88  DEF = 25
+  Speed     = 130  Range = 340
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Sorcerer Killer
+    [1] Execute (passive) — x1.5 damage to enemies under 30% HP.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    Trait: Sharp Skills = 25
+    Trait: Immortal Pierce = true
+    Immortal Pierce: true
+    PowerTune: 1.62
+
+--------------------------------------------------
+[UNIT] Yuto Okkuma
+  ID        = yuta
+  Name      = Yuto
+  World     = CursedSorcery
+  Element   = Light
+  Class     = Jumper
+  Playable  = true
+  HP        = 1008  ATK = 112.7  DEF = 25
+  Speed     = 120  Range = 310
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Rika Rush
+    [1] Rush (deploy) — 
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    Trait: Boss Breaker = 1.3
+    PowerTune: 1.9
+
+--------------------------------------------------
+[UNIT] Suguro Gento
+  ID        = geto
+  Name      = Gento
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Mage
+  Playable  = true
+  HP        = 791  ATK = 117.60000000000001  DEF = 15
+  Speed     = 100  Range = 860
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Cursed Spirit Swarm
+    [1] Blast (opener) — First attack: a blast on the target area (x3 ATK).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    PowerTune: 2.05
+
+--------------------------------------------------
+[UNIT] Satoshi Gojin
+  ID        = gojo
+  Name      = Gojin
+  World     = CursedSorcery
+  Element   = Light
+  Class     = Mage
+  Playable  = true
+  HP        = 826  ATK = 129.92  DEF = 15
+  Speed     = 100  Range = 950
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Infinity
+    [1] Dodge (passive) — Dodges one hit every 4s.
+    [2] Focus (deploy) — +10% crit chance and +30% crit damage.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Boss Breaker = 1.3
+    PowerTune: 2.19
+
+--------------------------------------------------
+[UNIT] Megu Fushimi
+  ID        = megumi
+  Name      = Megu
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Mage
+  Playable  = true
+  HP        = 721  ATK = 105  DEF = 15
+  Speed     = 100  Range = 700
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Ten Shadows
+    [1] Summon (deploy) — On deploy: calls 2 copies of itself at 35% power for 10s.
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.59
+
+--------------------------------------------------
+[UNIT] Nobaru Kugino
+  ID        = nobara
+  Name      = Nobaru
+  World     = CursedSorcery
+  Element   = Leaf
+  Class     = Mage
+  Playable  = true
+  HP        = 721  ATK = 105  DEF = 15
+  Speed     = 100  Range = 760
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Straw Doll
+    [1] Mark (opener) — First attack: enemies around the target take +25% damage for 6s (again every 14s).
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.11
+
+--------------------------------------------------
+[UNIT] Jotaru Kuzo
+  ID        = jotaro
+  Name      = Jotaru
+  World     = JoJo
+  Element   = Water
+  Class     = Stand
+  Playable  = true
+  HP        = 1526  ATK = 20.160000000000004  DEF = 40
+  Speed     = 100  Range = 72
+  Basic     = (basic attack)
+  Ultimate  = Star Platinum: The World  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Time Stop: One Second
+    [1] Stun (opener) — First attack: stuns enemies around the target for 1.5s.
+  -- PASSIVE / TRAITS --
+    Trait: Sharp Skills = 20
+    Trait: Immortal Pierce = true
+    Time Stop: 3s
+    Spawn Seal: true
+    Immortal Pierce: true
+    PowerTune: 1.41
+
+--------------------------------------------------
+[UNIT] DIOS
+  ID        = dio
+  Name      = DIOS
+  World     = JoJo
+  Element   = Dark
+  Class     = Stand
+  Playable  = true
+  HP        = 1526  ATK = 19.080000000000002  DEF = 40
+  Speed     = 100  Range = 71
+  Basic     = (basic attack)
+  Ultimate  = Road Roller  (mult x19, cd 17s)
+  -- SKILL / ABILITY --
+    Title: The World
+    [1] Stun (opener) — First attack: stuns enemies around the target for 2s.
+    [2] Absorb (passive) — Every kill: heals 10% max HP and +3% ATK (up to +30%).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    PowerTune: 1.6
+
+--------------------------------------------------
+[UNIT] Josuki Higashida
+  ID        = josuke
+  Name      = Josuki
+  World     = JoJo
+  Element   = Light
+  Class     = Stand
+  Playable  = true
+  HP        = 1400  ATK = 18.18  DEF = 40
+  Speed     = 100  Range = 73
+  Basic     = (basic attack)
+  Ultimate  = Restoration Breaker  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Crazy Diamond
+    [1] Heal (deploy) — On deploy: heals every ally for 22% of their max HP.
+    [2] Focus (deploy) — +15% crit chance and +30% crit damage.
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.27
+
+--------------------------------------------------
+[UNIT] Gionno Giovani
+  ID        = giorno
+  Name      = Gionno
+  World     = JoJo
+  Element   = Leaf
+  Class     = Stand
+  Playable  = true
+  HP        = 1456  ATK = 19.080000000000002  DEF = 40
+  Speed     = 100  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = Gold Experience Requiem  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Gold Experience: Life Giver
+    [1] War Cry (deploy) — On deploy: every ally gets +20% ATK for 8s and heals 10% HP.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    PowerTune: 1.09
+
+--------------------------------------------------
+[UNIT] Joline Kuzo
+  ID        = jolyne
+  Name      = Joline
+  World     = JoJo
+  Element   = Leaf
+  Class     = Stand
+  Playable  = true
+  HP        = 1456  ATK = 18.72  DEF = 40
+  Speed     = 100  Range = 82
+  Basic     = (basic attack)
+  Ultimate  = Stone Free Thread Web  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Stone Free
+    [1] Pull (opener) — First attack: drags the strongest enemy in reach to itself and stuns it 1.2s.
+    [2] Iron Wall (deploy) — On deploy: gets a 15% max-HP barrier and 15% less damage for 5s.
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.12
+
+--------------------------------------------------
+[UNIT] Brono Buccella
+  ID        = bruno
+  Name      = Brono
+  World     = JoJo
+  Element   = Water
+  Class     = Stand
+  Playable  = true
+  HP        = 1400  ATK = 17.82  DEF = 40
+  Speed     = 100  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = Zipper Ambush  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Sticky Fingers
+    [1] Dodge (passive) — Dodges one hit every 10s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    PowerTune: 1.27
+
+--------------------------------------------------
+[UNIT] Jean Polnaro
+  ID        = polnareff
+  Name      = Polnaro
+  World     = JoJo
+  Element   = Light
+  Class     = Stand
+  Playable  = true
+  HP        = 1344  ATK = 17.099999999999998  DEF = 40
+  Speed     = 100  Range = 112
+  Basic     = (basic attack)
+  Ultimate  = Armor-Off Rapier Storm  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Silver Chariot
+    [1] Focus (deploy) — +25% crit chance and +40% crit damage.
+    [2] Dodge (passive) — Dodges one hit every 12s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    PowerTune: 1.12
+
+--------------------------------------------------
+[UNIT] Noriyuki Kakyo
+  ID        = kakyoin
+  Name      = Kakyo
+  World     = JoJo
+  Element   = Leaf
+  Class     = Stand
+  Playable  = true
+  HP        = 1400  ATK = 16.740000000000002  DEF = 40
+  Speed     = 100  Range = 300
+  Basic     = (basic attack)
+  Ultimate  = Emerald Splash Barrage  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Emerald Splash
+    [1] Blast (opener) — First attack: a blast on the target area (x2.2 ATK) (again every 12s).
+    [2] Mark (opener) — First attack: enemies around the target take +15% damage for 5s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+
+--------------------------------------------------
+[UNIT] Okuyama Nijima
+  ID        = okuyasu
+  Name      = Okuyama
+  World     = JoJo
+  Element   = Dark
+  Class     = Stand
+  Playable  = true
+  HP        = 1344  ATK = 17.64  DEF = 40
+  Speed     = 100  Range = 92
+  Basic     = (basic attack)
+  Ultimate  = Spatial Erasure  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: The Hand
+    [1] Pull (opener) — First attack: drags the strongest enemy in reach to itself and stuns it 0.8s.
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.09
+
+--------------------------------------------------
+[UNIT] Koichiro Hiro
+  ID        = koichi
+  Name      = Koichiro
+  World     = JoJo
+  Element   = Light
+  Class     = Stand
+  Playable  = true
+  HP        = 1344  ATK = 15.66  DEF = 40
+  Speed     = 100  Range = 280
+  Basic     = (basic attack)
+  Ultimate  = 3 Freeze  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Echoes Act 3: 3 Freeze
+    [1] Wave (opener) — First attack: pushes nearby enemies back and slows them 60% for 5s (again every 10s).
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.12
+
+--------------------------------------------------
+[UNIT] Josef Jostar
+  ID        = joseph
+  Name      = Josef
+  World     = JoJo
+  Element   = Leaf
+  Class     = Stand
+  Playable  = true
+  HP        = 1400  ATK = 18.18  DEF = 40
+  Speed     = 100  Range = 170
+  Basic     = (basic attack)
+  Ultimate  = Hamon Vine Snap  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Hamon Overdrive
+    [1] Combo (passive) — Every 3 hits: one hit deals x1.6.
+    [2] Dodge (passive) — Dodges one hit every 7s.
+  -- PASSIVE / TRAITS --
+    PowerTune: 0.94
+
+--------------------------------------------------
+[UNIT] Diabolo
+  ID        = diavolo
+  Name      = Diabolo
+  World     = JoJo
+  Element   = Dark
+  Class     = Stand
+  Playable  = true
+  HP        = 1526  ATK = 19.62  DEF = 40
+  Speed     = 100  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = Time Erasure Strike  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: King Crimson
+    [1] Dodge (passive) — Dodges one hit every 6s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    Trait: Executioner = 1.5
+    Trait: Immortal Pierce = true
+    PowerTune: 1.59
+
+--------------------------------------------------
+[UNIT] Jotaru Kuzo · Part 4
+  ID        = jotaro_p4
+  Name      = Jotaru P4
+  World     = JoJo
+  Element   = Water
+  Class     = Stand
+  Playable  = true
+  HP        = 1568  ATK = 20.9  DEF = 46
+  Speed     = 104  Range = 74
+  Basic     = (basic attack)
+  Ultimate  = Star Platinum: The World  (mult x18, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Star Platinum: 2 Seconds
+    [1] Stun (opener) — First attack: stuns enemies around the target for 2.2s.
+    [2] Focus (deploy) — +10% crit chance and +25% crit damage.
+  -- PASSIVE / TRAITS --
+    Spawn Seal: true
+    PowerTune: 1.47
+
+--------------------------------------------------
+[UNIT] DIOS · The World
+  ID        = dio_world
+  Name      = DIOS World
+  World     = JoJo
+  Element   = Dark
+  Class     = Stand
+  Playable  = true
+  HP        = 1568  ATK = 19.36  DEF = 46
+  Speed     = 104  Range = 74
+  Basic     = (basic attack)
+  Ultimate  = The World: Road Roller  (mult x22, cd 16s)
+  -- SKILL / ABILITY --
+    Title: ZA WARUDO: Road Roller
+    [1] Stun (opener) — First attack: stuns enemies around the target for 2s.
+    [2] Blast (opener) — First attack: a blast on the target area (x3 ATK).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    Time Stop: 4s
+    Spawn Seal: true
+    PowerTune: 1.59
+
+--------------------------------------------------
+[UNIT] DIOS · Over Heaven
+  ID        = dio_heaven
+  Name      = DIOS Heaven
+  World     = JoJo
+  Element   = Light
+  Class     = Stand
+  Playable  = true
+  HP        = 1677  ATK = 21.060000000000002  DEF = 54
+  Speed     = 110  Range = 78
+  Basic     = (basic attack)
+  Ultimate  = Over Heaven: Reality Overwrite  (mult x27, cd 15s)
+  -- SKILL / ABILITY --
+    Title: Over Heaven
+    [1] Convert (passive) — An enemy it finishes fights for us for 10s at 60% power.
+    [2] Stun (opener) — First attack: stuns enemies around the target for 1.2s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    Time Stop: 5s
+    Spawn Seal: true
+    PowerTune: 1.67
+
+--------------------------------------------------
+[UNIT] Gionno · Requiem
+  ID        = giorno_requiem
+  Name      = Gionno Requiem
+  World     = JoJo
+  Element   = Light
+  Class     = Stand
+  Playable  = true
+  HP        = 1652  ATK = 21.96  DEF = 40
+  Speed     = 100  Range = 76
+  Basic     = (basic attack)
+  Ultimate  = Gold Experience Requiem  (mult x15, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Return to Zero
+    [1] Reflect (passive) — Sends 50% of the damage it takes back to the attacker.
+    [2] Rebirth (passive) — Once: when it falls, it comes back with 60% HP.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    Trait: Skill Drain = 0.15
+    Spawn Seal: true
+    PowerTune: 1.41
+
+--------------------------------------------------
+[UNIT] Ruffi
+  ID        = luffy_pre
+  Name      = Ruffi
+  World     = OnePiece
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1425  ATK = 145.20000000000002  DEF = 55
+  Speed     = 110  Range = 60
+  Basic     = Gum-Gum Pistol
+  Ultimate  = Gum-Gum Gatling  (mult x2.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Captain's Call
+    [1] War Cry (deploy) — On deploy: every ally gets +20% ATK for 8s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+
+--------------------------------------------------
+[UNIT] Ruffi 2Y
+  ID        = luffy_post
+  Name      = Ruffi 2Y
+  World     = OnePiece
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1656  ATK = 187.5  DEF = 55
+  Speed     = 110  Range = 70
+  Basic     = Haki Pistol
+  Ultimate  = Elephant Gun  (mult x2.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Conqueror's Haki
+    [1] Stun (opener) — First attack: stuns weaker enemies around the target for 2s.
+    [2] War Cry (deploy) — On deploy: every ally gets +15% ATK for 6s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    PowerTune: 0.88
+
+--------------------------------------------------
+[UNIT] Ruffi Gear 5
+  ID        = luffy_gear5
+  Name      = Ruffi G5
+  World     = OnePiece
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1936  ATK = 245  DEF = 55
+  Speed     = 115  Range = 60
+  Basic     = Rubber Punch
+  Ultimate  = Bajrang Gun  (mult x2.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Gear 5: Toon Force
+    [1] Rush (deploy) — 
+    [2] Dodge (passive) — Dodges one hit every 8s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Boss Breaker = 1.5
+    PowerTune: 0.92
+
+--------------------------------------------------
+[UNIT] Jinbo
+  ID        = jinbe
+  Name      = Jinbo
+  World     = OnePiece
+  Element   = Water
+  Class     = Tank
+  Playable  = true
+  HP        = 1680  ATK = 181.25  DEF = 55
+  Speed     = 102  Range = 55
+  Basic     = Fish-Man Karate
+  Ultimate  = Tidal Wall  (mult x2.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Fishman Karate: Wave
+    [1] Wave (opener) — First attack: pushes nearby enemies back and slows them 30% for 4s (again every 12s).
+    [2] Iron Wall (deploy) — On deploy: gets a 25% max-HP barrier and 25% less damage for 6s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    PowerTune: 0.81
+
+--------------------------------------------------
+[UNIT] Zolo
+  ID        = zoro
+  Name      = Zolo
+  World     = OnePiece
+  Element   = Leaf
+  Class     = Jumper
+  Playable  = true
+  HP        = 1116  ATK = 122.4  DEF = 25
+  Speed     = 120  Range = 180
+  Basic     = Three Sword Slash
+  Ultimate  = King of Hell  (mult x2, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Asura: Nine Swords
+    [1] Berserk (passive) — Once under 35% HP: +60% ATK and +30% speed for the rest of the fight.
+    [2] Combo (passive) — Every 3 hits: one hit deals x1.9.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    Trait: Sharp Skills = 20
+    Trait: Immortal Pierce = true
+    Immortal Pierce: true
+    PowerTune: 1.45
+
+--------------------------------------------------
+[UNIT] Sanjo
+  ID        = sanji
+  Name      = Sanjo
+  World     = OnePiece
+  Element   = Fire
+  Class     = Jumper
+  Playable  = true
+  HP        = 1047  ATK = 116.15  DEF = 25
+  Speed     = 125  Range = 150
+  Basic     = Aerial Spin Kick
+  Ultimate  = Ifrit Jambe  (mult x2, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Diable Jambe
+    [1] Flame Body (passive) — Close-range attackers catch fire.
+    [2] Focus (deploy) — +15% crit chance and +35% crit damage.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    Trait: Armor Break = true
+    Trait: Immortal Pierce = true
+    PowerTune: 2
+
+--------------------------------------------------
+[UNIT] Lao
+  ID        = law
+  Name      = Lao
+  World     = OnePiece
+  Element   = Water
+  Class     = Jumper
+  Playable  = true
+  HP        = 1034  ATK = 111.1  DEF = 25
+  Speed     = 115  Range = 230
+  Basic     = Air Slash
+  Ultimate  = ROOM  (mult x2, cd 12s)
+  -- SKILL / ABILITY --
+    Title: ROOM: Shambles
+    [1] Mark (opener) — First attack: enemies around the target take +25% damage for 6s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    Trait: Executioner = 1.4
+    Trait: Immortal Pierce = true
+    Spawn Seal: true
+    PowerTune: 1.71
+
+--------------------------------------------------
+[UNIT] Chobber
+  ID        = chopper
+  Name      = Chobber
+  World     = OnePiece
+  Element   = Leaf
+  Class     = Support
+  Playable  = true
+  HP        = 819  ATK = 45  DEF = 20
+  Speed     = 100  Range = 600
+  Basic     = Mint Heal
+  Ultimate  = Healing Circle  (mult xnil, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Rumble Ball: Monster Point
+    [1] Heal (deploy) — On deploy: heals every ally for 15% of their max HP.
+    [2] Berserk (passive) — Once under 30% HP: +80% ATK and +20% speed for the rest of the fight.
+
+--------------------------------------------------
+[UNIT] Nemi
+  ID        = nami
+  Name      = Nemi
+  World     = OnePiece
+  Element   = Light
+  Class     = Mage
+  Playable  = true
+  HP        = 745  ATK = 109.18  DEF = 15
+  Speed     = 100  Range = 820
+  Basic     = Zeus Bolt
+  Ultimate  = Thunderstorm  (mult x3, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Zeus Thunder
+    [1] Blast (opener) — First attack: a blast on the target area (x2.5 ATK).
+    [2] Stun (opener) — First attack: stuns enemies around the target for 0.8s.
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.53
+
+--------------------------------------------------
+[UNIT] Ase
+  ID        = ace
+  Name      = Ase
+  World     = OnePiece
+  Element   = Fire
+  Class     = Mage
+  Playable  = true
+  HP        = 840  ATK = 106.72  DEF = 15
+  Speed     = 105  Range = 780
+  Basic     = Fire Fist
+  Ultimate  = Entei  (mult x3, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Flame-Flame Fruit
+    [1] Flame Body (passive) — Close-range attackers catch fire.
+    [2] Rebirth (passive) — Once: when it falls, it comes back with 35% HP.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    PowerTune: 2.59
+
+--------------------------------------------------
+[UNIT] Robbin
+  ID        = robin
+  Name      = Robbin
+  World     = OnePiece
+  Element   = Leaf
+  Class     = Mage
+  Playable  = true
+  HP        = 760  ATK = 103.95  DEF = 15
+  Speed     = 96  Range = 880
+  Basic     = Giant Palm
+  Ultimate  = Arm Barrage  (mult x3, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Mil Fleur: Clutch
+    [1] Stun (opener) — First attack: stuns enemies around the target for 1.5s (again every 15s).
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.3
+
+--------------------------------------------------
+[UNIT] Darkbeard
+  ID        = blackbeard
+  Name      = Darkbeard
+  World     = OnePiece
+  Element   = Dark
+  Class     = Mage
+  Playable  = true
+  HP        = 974  ATK = 131.07999999999998  DEF = 15
+  Speed     = 88  Range = 720
+  Basic     = Dark Vortex
+  Ultimate  = Quake Vortex  (mult x3, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Black Hole
+    [1] Pull (opener) — First attack: drags the strongest enemy in reach to itself and stuns it 1.5s.
+    [2] Mark (opener) — First attack: enemies around the target take +20% damage for 6s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    PowerTune: 2.19
+
+--------------------------------------------------
+[UNIT] Jin Sungho
+  ID        = sung_jinwoo
+  Name      = Jin Sungho
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1247  ATK = 156  DEF = 36
+  Speed     = 126  Range = 380
+  Basic     = Dual Dagger Slash
+  Ultimate  = Arise  (mult x2, cd 16s)
+  -- SKILL / ABILITY --
+    Title: Shadow Soldiers
+    [1] Summon (deploy) — On deploy: calls 2 copies of itself at 30% power for 12s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    Trait: Executioner = 1.5
+    Trait: Immortal Pierce = true
+    Spawn Seal: true
+
+--------------------------------------------------
+[UNIT] Jin Sungho (E-Rank)
+  ID        = sung_jinwoo_e
+  Name      = Jin Sungho E
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1024  ATK = 108  DEF = 18
+  Speed     = 116  Range = 460
+  Basic     = Dagger Throw
+  Ultimate  = Arise  (mult x2, cd 16s)
+  -- SKILL / ABILITY --
+    Title: Ruler's Authority
+    [1] Pull (opener) — First attack: drags the strongest enemy in reach to itself and stuns it 1.5s.
+    [2] Summon (deploy) — On deploy: calls 3 copies of itself at 35% power for 12s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    PowerTune: 1.59
+
+--------------------------------------------------
+[UNIT] Igrim
+  ID        = shadow_igris
+  Name      = Igrim
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 720  ATK = 76  DEF = 36
+  Speed     = 112  Range = 112
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Beruk
+  ID        = shadow_beru
+  Name      = Beruk
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Jumper
+  Playable  = false
+  HP        = 480  ATK = 83  DEF = 20
+  Speed     = 147  Range = 200
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2, cd 0s)
+
+--------------------------------------------------
+[UNIT] Ironclad
+  ID        = shadow_iron
+  Name      = Ironclad
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1120  ATK = 61  DEF = 55
+  Speed     = 84  Range = 48
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Tuskar
+  ID        = shadow_tusk
+  Name      = Tuskar
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Mage
+  Playable  = false
+  HP        = 525  ATK = 72  DEF = 21
+  Speed     = 92  Range = 900
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 0s)
+
+--------------------------------------------------
+[UNIT] Tankor
+  ID        = shadow_tank
+  Name      = Tankor
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 895  ATK = 65  DEF = 40
+  Speed     = 122  Range = 38
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Gokun
+  ID        = goku
+  Name      = Gokun
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1652  ATK = 99.64  DEF = 35
+  Speed     = 118  Range = 70
+  Basic     = Straight Punch
+  Ultimate  = Spirit Bomb  (mult x4.2, cd 12s)
+  -- PASSIVE / TRAITS --
+    Trait: Boss Breaker = 1.35
+    PowerTune: 0.42
+
+--------------------------------------------------
+[UNIT] Begeta
+  ID        = vegeta
+  Name      = Begeta
+  World     = DragonBall
+  Element   = Water
+  Class     = Tank
+  Playable  = true
+  HP        = 1652  ATK = 107.06  DEF = 35
+  Speed     = 118  Range = 72
+  Basic     = Single Normal Strike
+  Ultimate  = Final Flash  (mult x3.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Saiyan Pride
+    [1] Rage (passive) — +5% ATK for every hit it takes (up to +50%).
+  -- PASSIVE / TRAITS --
+    Trait: Armor Break = true
+    Trait: Immortal Pierce = true
+    PowerTune: 0.44
+
+--------------------------------------------------
+[UNIT] Gohon
+  ID        = gohan
+  Name      = Gohon
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Tank
+  Playable  = true
+  HP        = 1516  ATK = 95.7  DEF = 30
+  Speed     = 118  Range = 71
+  Basic     = Single Normal Strike
+  Ultimate  = Masenko  (mult x3.4, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Hidden Potential
+    [1] Berserk (passive) — Once under 50% HP: +50% ATK and +15% speed for the rest of the fight.
+  -- PASSIVE / TRAITS --
+    Trait: Executioner = 1.5
+    Trait: Immortal Pierce = true
+    PowerTune: 0.53
+
+--------------------------------------------------
+[UNIT] Piccolon
+  ID        = piccolo
+  Name      = Piccolon
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Tank
+  Playable  = true
+  HP        = 1614  ATK = 86.9  DEF = 30
+  Speed     = 100  Range = 78
+  Basic     = Single Normal Strike
+  Ultimate  = Special Beam Cannon  (mult x3.4, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Namekian Regeneration
+    [1] Regen (passive) — Heals 3% max HP a second when not hit for 2s.
+    [2] Iron Wall (deploy) — On deploy: gets a 25% max-HP barrier and 20% less damage for 6s.
+  -- PASSIVE / TRAITS --
+    Trait: Sharp Skills = 30
+    PowerTune: 0.55
+
+--------------------------------------------------
+[UNIT] Future Tranks
+  ID        = future-trunks
+  Name      = Future Tranks
+  World     = DragonBall
+  Element   = Water
+  Class     = Tank
+  Playable  = true
+  HP        = 1652  ATK = 97.52000000000001  DEF = 35
+  Speed     = 118  Range = 71
+  Basic     = Two Sword Slashes
+  Ultimate  = Burning Attack  (mult x4.2, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Sword of Hope
+    [1] Combo (passive) — Every 4 hits: one hit deals x2.2.
+    [2] Execute (passive) — x1.5 damage to enemies under 30% HP.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Bleed — Hits open a wound that stacks up to 3 times.
+    Trait: Armor Break = true
+    Trait: Sharp Skills = 20
+    Trait: Immortal Pierce = true
+    PowerTune: 0.43
+
+--------------------------------------------------
+[UNIT] Dendo
+  ID        = dende
+  Name      = Dendo
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Support
+  Playable  = true
+  HP        = 748  ATK = 73  DEF = 25
+  Speed     = 118  Range = 640
+  Basic     = Gentle Palm Light
+  Ultimate  = Healing Light  (mult x2.6, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Dende's Blessing
+    [1] Heal (deploy) — On deploy: heals every ally for 30% of their max HP.
+
+--------------------------------------------------
+[UNIT] Freezo
+  ID        = frieza
+  Name      = Freezo
+  World     = DragonBall
+  Element   = Dark
+  Class     = Tank
+  Playable  = true
+  HP        = 1793  ATK = 121.25  DEF = 40
+  Speed     = 118  Range = 75
+  Basic     = Two Sweeping Tail
+  Ultimate  = Death Ball  (mult x4.2, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Emperor's Wrath
+    [1] Blast (opener) — First attack: a blast on the target area (x3 ATK).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Executioner = 1.6
+    Trait: Immortal Pierce = true
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Cello
+  ID        = cell
+  Name      = Cello
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Tank
+  Playable  = true
+  HP        = 1738  ATK = 117.6  DEF = 35
+  Speed     = 100  Range = 72
+  Basic     = Single Normal Strike
+  Ultimate  = Solar Kamehameha  (mult x3.4, cd 12s)
+  -- SKILL / ABILITY --
+    Title: Cell Regenerate
+    [1] Rebirth (passive) — Once: when it falls, it comes back with 40% HP.
+    [2] Regen (passive) — Heals 1.5% max HP a second when not hit for 3s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    Trait: Skill Drain = 0.2
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Majin Bubu
+  ID        = majin-buu
+  Name      = Majin Bubu
+  World     = DragonBall
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1678  ATK = 85.1  DEF = 30
+  Speed     = 100  Range = 76
+  Basic     = Single Normal Strike
+  Ultimate  = Majin Blast  (mult x3.6, cd 13s)
+  -- SKILL / ABILITY --
+    Title: Rubber Body
+    [1] Reflect (passive) — Sends 25% of the damage it takes back to the attacker.
+    [2] Iron Wall (deploy) — On deploy: gets a 40% max-HP barrier and 35% less damage for 8s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    Trait: Skill Drain = 0.2
+    PowerTune: 0.61
+
+--------------------------------------------------
+[UNIT] Brolo
+  ID        = broly
+  Name      = Brolo
+  World     = DragonBall
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1964  ATK = 109  DEF = 40
+  Speed     = 100  Range = 66
+  Basic     = Single Normal Strike
+  Ultimate  = Gigantic Roar  (mult x4.2, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Legendary Rage
+    [1] Berserk (passive) — Once under 35% HP: +70% ATK and +30% speed for the rest of the fight.
+    [2] Rage (passive) — +2% ATK for every hit it takes (up to +30%).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    Trait: Armor Break = true
+    Trait: Boss Breaker = 1.4
+    Trait: Immortal Pierce = true
+    PowerTune: 0.78
+
+--------------------------------------------------
+[UNIT] Bearus
+  ID        = beerus
+  Name      = Bearus
+  World     = DragonBall
+  Element   = Dark
+  Class     = Tank
+  Playable  = true
+  HP        = 1793  ATK = 95  DEF = 40
+  Speed     = 118  Range = 68
+  Basic     = Single Normal Strike
+  Ultimate  = Hakai  (mult x6, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Destroyer's Aura
+    [1] Execute (passive) — x2.5 damage to enemies under 40% HP.
+    [2] Slayer (passive) — x1.3 damage to bosses and bases.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Executioner = 2
+    Trait: Immortal Pierce = true
+    PowerTune: 0.48
+
+--------------------------------------------------
+[UNIT] Kurilo
+  ID        = krillin
+  Name      = Kurilo
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1188  ATK = 91.80000000000001  DEF = 25
+  Speed     = 118  Range = 69
+  Basic     = Two Kicks
+  Ultimate  = Destructo Disc  (mult x3.4, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Solar Flare
+    [1] Blind (opener) — First attack: enemies around the target miss 50% of their attacks for 4s (again every 16s).
+    [2] Iron Wall (deploy) — On deploy: gets a 30% max-HP barrier and 20% less damage for 6s.
+  -- PASSIVE / TRAITS --
+    Trait: Executioner = 1.8
+    Trait: Immortal Pierce = true
+    PowerTune: 0.61
+
+--------------------------------------------------
+[UNIT] Gokun Super
+  ID        = goku-super-saiyan
+  Name      = Gokun SS
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1793  ATK = 116.25  DEF = 40
+  Speed     = 118  Range = 71
+  Basic     = Super Saiyan Hook
+  Ultimate  = Instant Transmission Kamehameha  (mult x3.4, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Super Saiyan Surge
+    [1] Rage (passive) — +3% ATK for every hit it takes (up to +45%).
+    [2] Focus (deploy) — +10% crit chance and +30% crit damage.
+  -- PASSIVE / TRAITS --
+    Trait: Boss Breaker = 1.4
+    Trait: Sharp Skills = 15
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Gokun Ultra
+  ID        = goku-ultra-instinct
+  Name      = Gokun UI
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1920  ATK = 116.64000000000001  DEF = 45
+  Speed     = 118  Range = 75
+  Basic     = Instinct Counterpunch
+  Ultimate  = Ultra Instinct Counter-Rush  (mult x3.8, cd 10s)
+  -- SKILL / ABILITY --
+    Title: Ultra Instinct
+    [1] Dodge (passive) — Dodges one hit every 3s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Sharp Skills = 40
+    Trait: Executioner = 1.4
+    Trait: Immortal Pierce = true
+    Spawn Seal: true
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Begeta Blue
+  ID        = vegeta-blue
+  Name      = Begeta Blue
+  World     = DragonBall
+  Element   = Water
+  Class     = Tank
+  Playable  = true
+  HP        = 1942  ATK = 128.75  DEF = 40
+  Speed     = 118  Range = 74
+  Basic     = Single Normal Strike
+  Ultimate  = Final Flash: Blue  (mult x3.4, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Galick Cannon
+    [1] Blast (opener) — First attack: a blast on the target area (x3.2 ATK).
+    [2] Rage (passive) — +3% ATK for every hit it takes (up to +30%).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Armor Break = true
+    Trait: Sharp Skills = 20
+    Trait: Immortal Pierce = true
+    PowerTune: 0.36
+
+--------------------------------------------------
+[UNIT] Gohon Super 2
+  ID        = gohan-ssj2
+  Name      = Gohon SS2
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1793  ATK = 121.25  DEF = 40
+  Speed     = 118  Range = 73
+  Basic     = Single Normal Strike
+  Ultimate  = Father-Son Kamehameha  (mult x3.4, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Unleashed Fury
+    [1] Berserk (passive) — Once under 45% HP: +70% ATK and +20% speed for the rest of the fight.
+    [2] Combo (passive) — Every 5 hits: one hit deals x2.
+  -- PASSIVE / TRAITS --
+    Trait: Executioner = 1.7
+    Trait: Immortal Pierce = true
+    PowerTune: 0.65
+
+--------------------------------------------------
+[UNIT] Golden Freezo
+  ID        = golden-frieza
+  Name      = Golden Freezo
+  World     = DragonBall
+  Element   = Dark
+  Class     = Tank
+  Playable  = true
+  HP        = 1942  ATK = 133.75  DEF = 40
+  Speed     = 118  Range = 77
+  Basic     = Sweeping Tail Strikes
+  Ultimate  = Golden Death Ball  (mult x4.2, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Golden Death Beam
+    [1] Execute (passive) — x2 damage to enemies under 35% HP.
+    [2] Focus (deploy) — +20% crit chance and +40% crit damage.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Sharp Skills = 15
+    Trait: Executioner = 1.8
+    Trait: Immortal Pierce = true
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Perfect Cello
+  ID        = perfect-cell
+  Name      = Perfect Cello
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Tank
+  Playable  = true
+  HP        = 1889  ATK = 129.92000000000002  DEF = 40
+  Speed     = 100  Range = 74
+  Basic     = Single Normal Strike
+  Ultimate  = Perfect Kamehameha  (mult x3.4, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Perfect Absorption
+    [1] Absorb (passive) — Every kill: heals 15% max HP and +5% ATK (up to +50%).
+    [2] Rebirth (passive) — Once: when it falls, it comes back with 50% HP.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    Trait: Boss Breaker = 1.2
+    Trait: Skill Drain = 0.25
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Kid Bubu
+  ID        = kid-buu
+  Name      = Kid Bubu
+  World     = DragonBall
+  Element   = Dark
+  Class     = Tank
+  Playable  = true
+  HP        = 1793  ATK = 116.25  DEF = 40
+  Speed     = 118  Range = 74
+  Basic     = Single Normal Strike
+  Ultimate  = Planet Burst  (mult x3.6, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Chaos Self-Destruct
+    [1] Last Burst (passive) — When it falls: explodes for 40% of its max HP around it.
+    [2] Berserk (passive) — Once under 35% HP: +60% ATK and +30% speed for the rest of the fight.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    Trait: Skill Drain = 0.15
+    Trait: Executioner = 1.4
+    Trait: Immortal Pierce = true
+    PowerTune: 0.45
+
+--------------------------------------------------
+[UNIT] Brolo Full Power
+  ID        = broly-full-power
+  Name      = Brolo Max
+  World     = DragonBall
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1942  ATK = 131.89  DEF = 40
+  Speed     = 100  Range = 67
+  Basic     = Single Normal Strike
+  Ultimate  = Omega Blaster  (mult x4.2, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Berserker Charge
+    [1] Rush (deploy) — 
+    [2] Rage (passive) — +2% ATK for every hit it takes (up to +40%).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Armor Break = true
+    Trait: Boss Breaker = 1.6
+    Trait: Immortal Pierce = true
+    PowerTune: 0.68
+
+--------------------------------------------------
+[UNIT] Gokun Super 2
+  ID        = goku-ssj2
+  Name      = Gokun SS2
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1793  ATK = 120  DEF = 40
+  Speed     = 118  Range = 72
+  Basic     = Lightning-Quick One-Two
+  Ultimate  = Super Saiyan 2 Rush  (mult x4, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Ascended Saiyan
+    [1] Combo (passive) — Every 3 hits: one hit deals x1.8.
+  -- PASSIVE / TRAITS --
+    Trait: Boss Breaker = 1.45
+    Trait: Sharp Skills = 15
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Gokun Super 3
+  ID        = goku-ssj3
+  Name      = Gokun SS3
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1942  ATK = 121.25  DEF = 40
+  Speed     = 118  Range = 73
+  Basic     = Heavy Driving Punch
+  Ultimate  = Dragon Fist  (mult x3.8, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Dragon Fist Explosion
+    [1] Rush (deploy) — 
+    [2] Execute (passive) — x1.6 damage to enemies under 30% HP.
+  -- PASSIVE / TRAITS --
+    Trait: Boss Breaker = 1.6
+    PowerTune: 0.37
+
+--------------------------------------------------
+[UNIT] Gokun Super God
+  ID        = goku-god
+  Name      = Gokun God
+  World     = DragonBall
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1793  ATK = 113.75  DEF = 40
+  Speed     = 118  Range = 72
+  Basic     = God Ki Palm
+  Ultimate  = God Kamehameha  (mult x4.25, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Saiyan God Aura
+    [1] Regen (passive) — Heals 2% max HP a second when not hit for 1.5s.
+    [2] War Cry (deploy) — On deploy: every ally gets +15% ATK for 8s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    Trait: Skill Drain = 0.15
+    PowerTune: 0.46
+
+--------------------------------------------------
+[UNIT] Gokun Super Blue
+  ID        = goku-blue
+  Name      = Gokun Blue
+  World     = DragonBall
+  Element   = Water
+  Class     = Tank
+  Playable  = true
+  HP        = 1942  ATK = 118.75  DEF = 40
+  Speed     = 118  Range = 74
+  Basic     = Blue Rush Strike
+  Ultimate  = Kaio-ken Kamehameha  (mult x3.4, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Kaioken x10
+    [1] Berserk (passive) — Once under 60% HP: +50% ATK and +40% speed for the rest of the fight.
+    [2] Focus (deploy) — +15% crit chance and +30% crit damage.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Armor Break = true
+    Trait: Boss Breaker = 1.2
+    Trait: Immortal Pierce = true
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Gokun Ultra Sign
+  ID        = goku-ui-sign
+  Name      = Gokun UI Sign
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1793  ATK = 118.75  DEF = 40
+  Speed     = 118  Range = 73
+  Basic     = Instinct Palm Strike
+  Ultimate  = Gliding Kamehameha  (mult x3.4, cd 11s)
+  -- SKILL / ABILITY --
+    Title: Instinct Sign
+    [1] Dodge (passive) — Dodges one hit every 5s.
+    [2] Combo (passive) — Every 4 hits: one hit deals x2.
+  -- PASSIVE / TRAITS --
+    Trait: Sharp Skills = 30
+    PowerTune: 0.35
+
+--------------------------------------------------
+[UNIT] Saibaling
+  ID        = saibaman
+  Name      = Saibaling
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 540  ATK = 42  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Freezo Force Scout
+  ID        = frieza_scout
+  Name      = Freezo Scout
+  World     = DragonBall
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 770  ATK = 58  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Cello Jr.
+  ID        = cell_junior
+  Name      = Cello Jr.
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 1000  ATK = 74  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Yakom
+  ID        = yakon
+  Name      = Yakom
+  World     = DragonBall
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1230  ATK = 90  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Fly Head
+  ID        = fly_head
+  Name      = Fly Head
+  World     = CursedSorcery
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 540  ATK = 42  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Finger Bearer
+  ID        = finger_bearer
+  Name      = Finger Bearer
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 770  ATK = 58  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Centipede Curse
+  ID        = centipede_curse
+  Name      = Centipede Curse
+  World     = CursedSorcery
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 1000  ATK = 74  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Sewer Curse
+  ID        = sewer_curse
+  Name      = Sewer Curse
+  World     = CursedSorcery
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 1230  ATK = 90  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Clown Pirates Deckhand
+  ID        = buggy_deckhand
+  Name      = Clown Deckhand
+  World     = OnePiece
+  Element   = Fire
+  Class     = Tank
+  Playable  = false
+  HP        = 540  ATK = 42  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Mace Pirates Raider
+  ID        = alvida_raider
+  Name      = Mace Raider
+  World     = OnePiece
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 770  ATK = 58  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Shark Pirates Fish-Man
+  ID        = arlong_raider
+  Name      = Shark Fish-Man
+  World     = OnePiece
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 1000  ATK = 74  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Darkbeard Pirates Lookout
+  ID        = blackbeard_lookout
+  Name      = Darkbeard Lookout
+  World     = OnePiece
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1230  ATK = 90  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Shiko Iera
+  ID        = shoko
+  Name      = Shiko
+  World     = CursedSorcery
+  Element   = Leaf
+  Class     = Support
+  Playable  = true
+  HP        = 803  ATK = 40  DEF = 20
+  Speed     = 100  Range = 720
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult xnil, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Reverse Cursed Technique
+    [1] Heal (deploy) — On deploy: heals every ally for 20% of their max HP.
+    [2] Regen (passive) — Heals 1.5% max HP a second when not hit for 2s.
+
+--------------------------------------------------
+[UNIT] Sukuro · 1 Finger
+  ID        = sukuna_1
+  Name      = Sukuro I
+  World     = CursedSorcery
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1646  ATK = 164.01999999999998  DEF = 59
+  Speed     = 110  Range = 43
+  Basic     = (basic attack)
+  Ultimate  = Cursed Cleave  (mult x2.62, cd 14s)
+  -- SKILL / ABILITY --
+    Title: Malevolent Shrine
+    [1] Rage (passive) — +3% ATK for every hit it takes (up to +45%).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    PowerTune: 1.1
+
+--------------------------------------------------
+[UNIT] Sukuro · 5 Fingers
+  ID        = sukuna_2
+  Name      = Sukuro II
+  World     = CursedSorcery
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1751  ATK = 168.54000000000002  DEF = 65
+  Speed     = 113  Range = 46
+  Basic     = (basic attack)
+  Ultimate  = Cursed Cleave  (mult x2.84, cd 15s)
+  -- SKILL / ABILITY --
+    Title: King of Curses
+    [1] Berserk (passive) — Once under 40% HP: +60% ATK and +30% speed for the rest of the fight.
+    [2] Absorb (passive) — Every kill: heals 8% max HP and +4% ATK (up to +30%).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    PowerTune: 1.26
+
+--------------------------------------------------
+[UNIT] Sukuro · 10 Fingers
+  ID        = sukuna_3
+  Name      = Sukuro III
+  World     = CursedSorcery
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1872  ATK = 182  DEF = 72
+  Speed     = 116  Range = 49
+  Basic     = (basic attack)
+  Ultimate  = Cursed Cleave  (mult x3.06, cd 16s)
+  -- SKILL / ABILITY --
+    Title: Cleave
+    [1] Execute (passive) — x1.8 damage to enemies under 35% HP.
+    [2] Rage (passive) — +2% ATK for every hit it takes (up to +20%).
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+    PowerTune: 1.15
+
+--------------------------------------------------
+[UNIT] Sukuro · Complete Form
+  ID        = sukuna_complete
+  Name      = Sukuro Complete
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Tank
+  Playable  = true
+  HP        = 2137  ATK = 225.77  DEF = 79
+  Speed     = 119  Range = 52
+  Basic     = (basic attack)
+  Ultimate  = Malefic Shrine  (mult x3.28, cd 24s)
+  -- SKILL / ABILITY --
+    Title: World Cutting Slash
+    [1] Blast (opener) — First attack: a blast on the target area (x4 ATK).
+    [2] Execute (passive) — x2 damage to enemies under 30% HP.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Lifesteal — Heals 18% of the damage dealt.
+    Trait: Immortal Pierce = true
+    Spawn Seal: true
+    Immortal Pierce: true
+    PowerTune: 0.92
+
+--------------------------------------------------
+[UNIT] Gojin · Six Eyes
+  ID        = gojo_unbound
+  Name      = Gojin Six Eyes
+  World     = CursedSorcery
+  Element   = Light
+  Class     = Mage
+  Playable  = true
+  HP        = 863  ATK = 137.74  DEF = 27
+  Speed     = 108  Range = 1050
+  Basic     = Azure Pulse
+  Ultimate  = Hollow Purple  (mult x3.7, cd 16s)
+  -- SKILL / ABILITY --
+    Title: Reversal: Red
+    [1] Blast (opener) — First attack: a blast on the target area (x3.5 ATK) (again every 18s).
+    [2] Dodge (passive) — Dodges one hit every 6s.
+  -- PASSIVE / TRAITS --
+    Hit Effect: Max HP Shred — Every hit cuts the target's max HP by 2.5% (down to 75%).
+    Trait: Boss Breaker = 1.45
+    Spawn Seal: true
+    PowerTune: 2.12
+
+--------------------------------------------------
+[UNIT] Ichiga · Human
+  ID        = ichiga_human
+  Name      = Ichiga · Human
+  World     = Bleach
+  Element   = Light
+  Class     = Jumper
+  Playable  = true
+  HP        = 800  ATK = 63  DEF = 24
+  Speed     = 104  Range = 180
+  Basic     = Street Combo
+  Ultimate  = Soul Badge  (mult x2, cd 17.1s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Fullbring
+  ID        = ichiga_fullbring
+  Name      = Ichiga · Fullbring
+  World     = Bleach
+  Element   = Light
+  Class     = Jumper
+  Playable  = true
+  HP        = 1250  ATK = 82  DEF = 30
+  Speed     = 111  Range = 180
+  Basic     = Badge Blade Slash
+  Ultimate  = Full Release  (mult x2.2, cd 16.2s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Fullbring Complete
+  ID        = ichiga_fullbring_x
+  Name      = Ichiga · Fullbring Complete
+  World     = Bleach
+  Element   = Light
+  Class     = Jumper
+  Playable  = true
+  HP        = 1200  ATK = 87  DEF = 32
+  Speed     = 118  Range = 180
+  Basic     = Armoured Blade Combo
+  Ultimate  = Absolute Bring  (mult x2.5, cd 15.3s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Restored Bankai
+  ID        = ichiga_restored
+  Name      = Ichiga · Restored Bankai
+  World     = Bleach
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1800  ATK = 102  DEF = 40
+  Speed     = 125  Range = 180
+  Basic     = Restored Katana Slash
+  Ultimate  = Black & White Moon Fang  (mult x2.9, cd 14.4s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Substitute
+  ID        = ichiga
+  Name      = Ichiga · Substitute
+  World     = Bleach
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1150  ATK = 82  DEF = 30
+  Speed     = 111  Range = 180
+  Basic     = Cleaver Chop
+  Ultimate  = BANKAI  (mult x2.4, cd 16.2s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Bankai
+  ID        = ichiga_bankai
+  Name      = Ichiga · Bankai
+  World     = Bleach
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1150  ATK = 90  DEF = 30
+  Speed     = 118  Range = 180
+  Basic     = Katana Rush
+  Ultimate  = Heaven Splitter  (mult x2.6, cd 15.3s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Masked
+  ID        = ichiga_visored
+  Name      = Ichiga · Masked
+  World     = Bleach
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1700  ATK = 106  DEF = 38
+  Speed     = 125  Range = 180
+  Basic     = Masked Slash
+  Ultimate  = Hollow Moon Fang Cross  (mult x3, cd 14.4s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Inner Hollow
+  ID        = ichiga_inner
+  Name      = Ichiga · Inner Hollow
+  World     = Bleach
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1650  ATK = 109  DEF = 36
+  Speed     = 132  Range = 180
+  Basic     = Chain Slash
+  Ultimate  = Instinct Overdrive  (mult x3.1, cd 13.5s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Vasto Lord
+  ID        = ichiga_vasto
+  Name      = Ichiga · Vasto Lord
+  World     = Bleach
+  Element   = Dark
+  Class     = Tank
+  Playable  = true
+  HP        = 2300  ATK = 87  DEF = 55
+  Speed     = 139  Range = 65
+  Basic     = Hollow Claw
+  Ultimate  = Grand Hollow Getsuga  (mult x3.2, cd 12.6s)
+
+--------------------------------------------------
+[UNIT] Ichiga · Final Moon
+  ID        = ichiga_mugetsu
+  Name      = Ichiga · Final Moon
+  World     = Bleach
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 1950  ATK = 106  DEF = 48
+  Speed     = 146  Range = 180
+  Basic     = Dark Armblade
+  Ultimate  = Moonless  (mult x3.6, cd 11.7s)
+
+--------------------------------------------------
+[UNIT] Ichiga · True Blades
+  ID        = ichiga_true
+  Name      = Ichiga · True Blades
+  World     = Bleach
+  Element   = Light
+  Class     = Jumper
+  Playable  = true
+  HP        = 1750  ATK = 106  DEF = 40
+  Speed     = 132  Range = 180
+  Basic     = Twin Blade Combo
+  Ultimate  = Moon Fang Cross  (mult x3.1, cd 13.5s)
+
+--------------------------------------------------
+[UNIT] Ichiga · True Bankai
+  ID        = ichiga_true_bankai
+  Name      = Ichiga · True Bankai
+  World     = Bleach
+  Element   = Light
+  Class     = Jumper
+  Playable  = true
+  HP        = 2050  ATK = 107  DEF = 52
+  Speed     = 153  Range = 180
+  Basic     = Twin Cleaver Combo
+  Ultimate  = Final Fang  (mult x3.8, cd 10.8s)
+
+--------------------------------------------------
+[UNIT] Yamamoto
+  ID        = yamamoto
+  Name      = Yamamoto
+  World     = Bleach
+  Element   = Fire
+  Class     = Tank
+  Playable  = true
+  HP        = 1550  ATK = 103  DEF = 35
+  Speed     = 110  Range = 76
+  Basic     = Ryujin Jakka
+  Ultimate  = Zanka no Tachi - North  (mult x2.65, cd 15s)
+  -- PASSIVE / TRAITS --
+    Hit Effect: Burn — Hits set the target on fire for 3s.
+
+--------------------------------------------------
+[UNIT] Reborn
+  ID        = reborn
+  Name      = Reborn
+  World     = Reborn
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1320  ATK = 101  DEF = 37
+  Speed     = 129  Range = 64
+  Basic     = Jab
+  Ultimate  = Finishing Punch  (mult x1.85, cd 14s)
+
+--------------------------------------------------
+[UNIT] Reborn Shiny
+  ID        = reborn_shiny
+  Name      = Reborn Shiny
+  World     = Reborn
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1320  ATK = 101  DEF = 37
+  Speed     = 129  Range = 64
+  Basic     = Jab
+  Ultimate  = Finishing Punch  (mult x1.85, cd 14s)
+
+--------------------------------------------------
+[UNIT] Small Curse
+  ID        = blob_small
+  Name      = Small Curse
+  World     = nil
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 260  ATK = 22  DEF = 10
+  Speed     = 90  Range = 8
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult xnil, cd nils)
+
+--------------------------------------------------
+[UNIT] Big Curse
+  ID        = blob_big
+  Name      = Big Curse
+  World     = nil
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 1300  ATK = 60  DEF = 40
+  Speed     = 60  Range = 8
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult xnil, cd nils)
+
+--------------------------------------------------
+[UNIT] Curse King
+  ID        = blob_boss
+  Name      = Curse King
+  World     = nil
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 5200  ATK = 110  DEF = 60
+  Speed     = 45  Range = 8
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult xnil, cd nils)
+
+--------------------------------------------------
+[UNIT] Chromo
+  ID        = recruit_chrome
+  Name      = Chromo
+  World     = Guests
+  Element   = Water
+  Class     = Mage
+  Playable  = true
+  HP        = 665  ATK = 95  DEF = 15
+  Speed     = 100  Range = 680
+  Basic     = (basic attack)
+  Ultimate  = Pressure Flask  (mult x1.55, cd 13s)
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.69
+
+--------------------------------------------------
+[UNIT] Tanjuro Kamada
+  ID        = recruit_tanjiro_kamado
+  Name      = Tanjuro Kamada
+  World     = Guests
+  Element   = Water
+  Class     = Jumper
+  Playable  = true
+  HP        = 855  ATK = 104  DEF = 25
+  Speed     = 120  Range = 290
+  Basic     = (basic attack)
+  Ultimate  = Water Step  (mult x1.55, cd 12s)
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.34
+
+--------------------------------------------------
+[UNIT] Tamako Kotatsu
+  ID        = recruit_tamaki_kotatsu
+  Name      = Tamako Kotatsu
+  World     = Guests
+  Element   = Fire
+  Class     = Jumper
+  Playable  = true
+  HP        = 855  ATK = 104  DEF = 25
+  Speed     = 120  Range = 240
+  Basic     = (basic attack)
+  Ultimate  = Ember Leap  (mult x1.55, cd 12s)
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.83
+
+--------------------------------------------------
+[UNIT] Magno Swing
+  ID        = recruit_senku_ishigami
+  Name      = Magno Swing
+  World     = Guests
+  Element   = Fire
+  Class     = Mage
+  Playable  = true
+  HP        = 665  ATK = 95  DEF = 15
+  Speed     = 100  Range = 860
+  Basic     = (basic attack)
+  Ultimate  = Fireball Pitch  (mult x1.55, cd 13s)
+  -- PASSIVE / TRAITS --
+    PowerTune: 2.05
+
+--------------------------------------------------
+[UNIT] Juvio Lokser
+  ID        = recruit_ami_mizuno_sailor_mercury
+  Name      = Juvio Lokser
+  World     = Guests
+  Element   = Water
+  Class     = Support
+  Playable  = true
+  HP        = 713  ATK = 36  DEF = 20
+  Speed     = 100  Range = 780
+  Basic     = (basic attack)
+  Ultimate  = Rain Veil  (mult x1.55, cd 14s)
+
+--------------------------------------------------
+[UNIT] Ritsu Kageyamo
+  ID        = recruit_ritsu_kageyama
+  Name      = Ritsu Kageyamo
+  World     = Guests
+  Element   = Dark
+  Class     = Mage
+  Playable  = true
+  HP        = 707  ATK = 102  DEF = 15
+  Speed     = 100  Range = 800
+  Basic     = (basic attack)
+  Ultimate  = Pressure Wave  (mult x1.7, cd 13s)
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.93
+
+--------------------------------------------------
+[UNIT] Heiro
+  ID        = recruit_kuroko_shirai
+  Name      = Heiro
+  World     = Guests
+  Element   = Dark
+  Class     = Jumper
+  Playable  = true
+  HP        = 909  ATK = 112  DEF = 25
+  Speed     = 120  Range = 360
+  Basic     = (basic attack)
+  Ultimate  = Shadow Dash  (mult x1.7, cd 12s)
+  -- PASSIVE / TRAITS --
+    PowerTune: 1.56
+
+--------------------------------------------------
+[UNIT] Maomeo
+  ID        = recruit_maomao
+  Name      = Maomeo
+  World     = Guests
+  Element   = Light
+  Class     = Support
+  Playable  = true
+  HP        = 758  ATK = 39  DEF = 20
+  Speed     = 100  Range = 700
+  Basic     = (basic attack)
+  Ultimate  = Herbal Remedy  (mult x1.7, cd 14s)
+
+--------------------------------------------------
+[UNIT] Shikamaro Naru
+  ID        = recruit_shikamaru_nara
+  Name      = Shikamaro Naru
+  World     = Guests
+  Element   = Dark
+  Class     = Support
+  Playable  = true
+  HP        = 758  ATK = 39  DEF = 20
+  Speed     = 100  Range = 840
+  Basic     = (basic attack)
+  Ultimate  = Shadow Pin  (mult x1.7, cd 14s)
+
+--------------------------------------------------
+[UNIT] Maki Ozena
+  ID        = recruit_maki_oze
+  Name      = Maki Ozena
+  World     = Guests
+  Element   = Fire
+  Class     = Support
+  Playable  = true
+  HP        = 802  ATK = 42  DEF = 20
+  Speed     = 100  Range = 650
+  Basic     = (basic attack)
+  Ultimate  = Ember Ward  (mult x1.85, cd 14s)
+
+--------------------------------------------------
+[UNIT] Hako
+  ID        = recruit_haku
+  Name      = Hako
+  World     = Guests
+  Element   = Water
+  Class     = Mage
+  Playable  = true
+  HP        = 749  ATK = 109  DEF = 15
+  Speed     = 100  Range = 740
+  Basic     = (basic attack)
+  Ultimate  = Ice Shard Fan  (mult x1.85, cd 13s)
+  -- PASSIVE / TRAITS --
+    PowerTune: 2.21
+
+--------------------------------------------------
+[UNIT] Winri Rockbelle
+  ID        = recruit_winry_rockbell
+  Name      = Winri Rockbelle
+  World     = Guests
+  Element   = Light
+  Class     = Support
+  Playable  = true
+  HP        = 802  ATK = 42  DEF = 20
+  Speed     = 100  Range = 680
+  Basic     = (basic attack)
+  Ultimate  = Field Repairs  (mult x1.85, cd 14s)
+
+--------------------------------------------------
+[UNIT] Ben
+  ID        = ben
+  Name      = Ben
+  World     = Omnitrix
+  Element   = Light
+  Class     = Tank
+  Playable  = true
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 105  Range = 46
+  Basic     = (basic attack)
+  Ultimate  = Omnitrix Activation  (mult x1, cd 17s)
+  -- SKILL / ABILITY --
+    Title: It's Hero Time!
+    [1] War Cry (deploy) — On deploy: every ally gets +12% ATK for 8s.
+    [2] Iron Wall (deploy) — On deploy: every ally gets a 25% max-HP barrier and 20% less damage for 6s.
+
+--------------------------------------------------
+[UNIT] Feedback
+  ID        = ben_feedback
+  Name      = Feedback
+  World     = Omnitrix
+  Element   = Light
+  Class     = Mage
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 103  Range = 315
+  Basic     = (basic attack)
+  Ultimate  = Circuit Discharge  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Swampfire
+  ID        = ben_swampfire
+  Name      = Swampfire
+  World     = Omnitrix
+  Element   = Fire
+  Class     = Mage
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 97  Range = 295
+  Basic     = (basic attack)
+  Ultimate  = Wildfire Surge  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Big Chill
+  ID        = ben_big_chill
+  Name      = Big Chill
+  World     = Omnitrix
+  Element   = Water
+  Class     = Mage
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 112  Range = 340
+  Basic     = (basic attack)
+  Ultimate  = Cryo Veil  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Diamondhead
+  ID        = ben_diamondhead
+  Name      = Diamondhead
+  World     = Omnitrix
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 93  Range = 105
+  Basic     = (basic attack)
+  Ultimate  = Prism Barrage  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] XLR8
+  ID        = ben_xlr8
+  Name      = XLR8
+  World     = Omnitrix
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 162  Range = 82
+  Basic     = (basic attack)
+  Ultimate  = Velocity Break  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Overflow
+  ID        = ben_overflow
+  Name      = Overflow
+  World     = Omnitrix
+  Element   = Water
+  Class     = Mage
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 94  Range = 315
+  Basic     = (basic attack)
+  Ultimate  = Pressure Cannon  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Humungousaur
+  ID        = ben_humungousaur
+  Name      = Humungousaur
+  World     = Omnitrix
+  Element   = Fire
+  Class     = Tank
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 84  Range = 91
+  Basic     = (basic attack)
+  Ultimate  = Seismic Slam  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Grey Matter
+  ID        = ben_grey_matter
+  Name      = Grey Matter
+  World     = Omnitrix
+  Element   = Light
+  Class     = Mage
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 115  Range = 290
+  Basic     = (basic attack)
+  Ultimate  = Calculated Strike  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Upgrade
+  ID        = ben_upgrade
+  Name      = Upgrade
+  World     = Omnitrix
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 106  Range = 123
+  Basic     = (basic attack)
+  Ultimate  = System Override  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Jetray
+  ID        = ben_jetray
+  Name      = Jetray
+  World     = Omnitrix
+  Element   = Fire
+  Class     = Mage
+  Playable  = false
+  HP        = 1540  ATK = 108  DEF = 44
+  Speed     = 128  Range = 365
+  Basic     = (basic attack)
+  Ultimate  = Neuroshock Wave  (mult x1.8, cd 7s)
+
+--------------------------------------------------
+[UNIT] Fly Head
+  ID        = monster_fly_head
+  Name      = Fly Head
+  World     = CursedSorcery
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 540  ATK = 42  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Rainbow Dragon
+  ID        = monster_rainbow_dragon
+  Name      = Rainbow Dragon
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1008  ATK = 122.88  DEF = 25
+  Speed     = 130  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2, cd 12s)
+
+--------------------------------------------------
+[UNIT] Smallpox Deity
+  ID        = monster_smallpox_deity
+  Name      = Smallpox Deity
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 791  ATK = 117.60000000000001  DEF = 15
+  Speed     = 100  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+
+--------------------------------------------------
+[UNIT] Dagon
+  ID        = monster_dagon
+  Name      = Dagon
+  World     = CursedSorcery
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 826  ATK = 129.92  DEF = 15
+  Speed     = 100  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+
+--------------------------------------------------
+[UNIT] Kung-Fu Dugong
+  ID        = monster_kung_fu_dugong
+  Name      = Kung-Fu Dugong
+  World     = OnePiece
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 540  ATK = 42  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Momoo
+  ID        = monster_momoo
+  Name      = Momoo
+  World     = OnePiece
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 1680  ATK = 181.25  DEF = 55
+  Speed     = 102  Range = 55
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 12s)
+
+--------------------------------------------------
+[UNIT] Lord of the Coast
+  ID        = monster_lord_coast
+  Name      = Lord of the Coast
+  World     = OnePiece
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 974  ATK = 131.07999999999998  DEF = 15
+  Speed     = 88  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+
+--------------------------------------------------
+[UNIT] Surume
+  ID        = monster_surume
+  Name      = Surume
+  World     = OnePiece
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 1936  ATK = 245  DEF = 55
+  Speed     = 115  Range = 60
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 12s)
+
+--------------------------------------------------
+[UNIT] Tower of Gray
+  ID        = monster_tower_gray
+  Name      = Tower of Gray
+  World     = JoJo
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 1344  ATK = 15.66  DEF = 40
+  Speed     = 100  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x15, cd 14s)
+
+--------------------------------------------------
+[UNIT] Dark Blue Moon
+  ID        = monster_dark_blue_moon
+  Name      = Dark Blue Moon
+  World     = JoJo
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 1344  ATK = 17.099999999999998  DEF = 40
+  Speed     = 100  Range = 112
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x15, cd 14s)
+
+--------------------------------------------------
+[UNIT] High Priestess
+  ID        = monster_high_priestess
+  Name      = High Priestess
+  World     = JoJo
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 1400  ATK = 18.18  DEF = 40
+  Speed     = 100  Range = 73
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x15, cd 14s)
+
+--------------------------------------------------
+[UNIT] Cream
+  ID        = monster_cream
+  Name      = Cream
+  World     = JoJo
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1526  ATK = 19.080000000000002  DEF = 40
+  Speed     = 100  Range = 71
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x19, cd 17s)
+
+--------------------------------------------------
+[UNIT] Yakon
+  ID        = monster_yakon
+  Name      = Yakon
+  World     = DragonBall
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1230  ATK = 90  DEF = 20
+  Speed     = 86  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Tambourine
+  ID        = monster_tambourine
+  Name      = Tambourine
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 1614  ATK = 86.9  DEF = 30
+  Speed     = 100  Range = 78
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3.4, cd 13s)
+
+--------------------------------------------------
+[UNIT] Hirudegarn
+  ID        = monster_hirudegarn
+  Name      = Hirudegarn
+  World     = DragonBall
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 1738  ATK = 117.6  DEF = 35
+  Speed     = 100  Range = 72
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3.4, cd 12s)
+
+--------------------------------------------------
+[UNIT] Great Ape
+  ID        = monster_great_ape
+  Name      = Great Ape
+  World     = DragonBall
+  Element   = Fire
+  Class     = Tank
+  Playable  = false
+  HP        = 1964  ATK = 109  DEF = 40
+  Speed     = 100  Range = 66
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x4.2, cd 11s)
+
+--------------------------------------------------
+[UNIT] Ice Bear
+  ID        = monster_ice_bear
+  Name      = Ice Bear
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1120  ATK = 61  DEF = 55
+  Speed     = 84  Range = 48
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Kasaka
+  ID        = monster_kasaka
+  Name      = Kasaka
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 525  ATK = 72  DEF = 21
+  Speed     = 92  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 0s)
+
+--------------------------------------------------
+[UNIT] Giant Dungeon Spider
+  ID        = monster_dungeon_spider
+  Name      = Giant Dungeon Spider
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 895  ATK = 65  DEF = 40
+  Speed     = 122  Range = 38
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Ant King
+  ID        = monster_ant_king
+  Name      = Ant King
+  World     = SoloLeveling
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 720  ATK = 76  DEF = 36
+  Speed     = 112  Range = 112
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 0s)
+
+--------------------------------------------------
+[UNIT] Shukako
+  ID        = monster_world_boss_1
+  Name      = Shukako
+  World     = Enemies
+  Element   = Fire
+  Class     = Tank
+  Playable  = false
+  HP        = 1646  ATK = 164.01999999999998  DEF = 59
+  Speed     = 110  Range = 43
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.62, cd 14s)
+
+--------------------------------------------------
+[UNIT] Matatabo
+  ID        = monster_world_boss_2
+  Name      = Matatabo
+  World     = Enemies
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1615  ATK = 169.60000000000002  DEF = 55
+  Speed     = 105  Range = 36
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 12s)
+
+--------------------------------------------------
+[UNIT] Isobo
+  ID        = monster_world_boss_3
+  Name      = Isobo
+  World     = Enemies
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1008  ATK = 122.88  DEF = 25
+  Speed     = 130  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2, cd 12s)
+
+--------------------------------------------------
+[UNIT] Songoro
+  ID        = monster_world_boss_4
+  Name      = Songoro
+  World     = Enemies
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 826  ATK = 129.92  DEF = 15
+  Speed     = 100  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+
+--------------------------------------------------
+[UNIT] Kokuro
+  ID        = monster_world_boss_5
+  Name      = Kokuro
+  World     = Enemies
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1526  ATK = 19.080000000000002  DEF = 40
+  Speed     = 100  Range = 71
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x19, cd 17s)
+
+--------------------------------------------------
+[UNIT] Saikan
+  ID        = monster_world_boss_6
+  Name      = Saikan
+  World     = Enemies
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1526  ATK = 19.62  DEF = 40
+  Speed     = 100  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x15, cd 14s)
+
+--------------------------------------------------
+[UNIT] Chomai
+  ID        = monster_world_boss_7
+  Name      = Chomai
+  World     = Enemies
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 974  ATK = 131.07999999999998  DEF = 15
+  Speed     = 88  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+
+--------------------------------------------------
+[UNIT] Gyuko
+  ID        = monster_world_boss_8
+  Name      = Gyuko
+  World     = Enemies
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 1936  ATK = 245  DEF = 55
+  Speed     = 115  Range = 60
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 12s)
+
+--------------------------------------------------
+[UNIT] Kurana
+  ID        = monster_world_boss_9
+  Name      = Kurana
+  World     = Enemies
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 1738  ATK = 117.6  DEF = 35
+  Speed     = 100  Range = 72
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3.4, cd 12s)
+
+--------------------------------------------------
+[UNIT] Jubiro
+  ID        = monster_world_boss_10
+  Name      = Jubiro
+  World     = Enemies
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 1920  ATK = 116.64000000000001  DEF = 45
+  Speed     = 118  Range = 75
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3.8, cd 10s)
+
+--------------------------------------------------
+[UNIT] Ko-Guy
+  ID        = monster_ko_guy
+  Name      = Ko-Guy
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1008  ATK = 122.88  DEF = 25
+  Speed     = 130  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2, cd 12s)
+
+--------------------------------------------------
+[UNIT] Kuchisake-Onna
+  ID        = monster_kuchisake_onna
+  Name      = Kuchisake-Onna
+  World     = CursedSorcery
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 791  ATK = 117.60000000000001  DEF = 15
+  Speed     = 100  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3, cd 13s)
+
+--------------------------------------------------
+[UNIT] Fighting Fish
+  ID        = monster_fighting_fish
+  Name      = Fighting Fish
+  World     = OnePiece
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 1034  ATK = 111.1  DEF = 25
+  Speed     = 115  Range = 160
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2, cd 12s)
+
+--------------------------------------------------
+[UNIT] Bananawani
+  ID        = monster_bananawani
+  Name      = Bananawani
+  World     = OnePiece
+  Element   = Fire
+  Class     = Tank
+  Playable  = false
+  HP        = 1656  ATK = 187.5  DEF = 55
+  Speed     = 110  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.4, cd 12s)
+
+--------------------------------------------------
+[UNIT] Ebony Devil
+  ID        = monster_ebony_devil
+  Name      = Ebony Devil
+  World     = JoJo
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 1526  ATK = 20.160000000000004  DEF = 40
+  Speed     = 100  Range = 72
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x15, cd 14s)
+
+--------------------------------------------------
+[UNIT] Death Thirteen
+  ID        = monster_death_thirteen
+  Name      = Death Thirteen
+  World     = JoJo
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1526  ATK = 19.62  DEF = 40
+  Speed     = 100  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x15, cd 14s)
+
+--------------------------------------------------
+[UNIT] Inoshikacho
+  ID        = monster_inoshikacho
+  Name      = Inoshikacho
+  World     = DragonBall
+  Element   = Light
+  Class     = Tank
+  Playable  = false
+  HP        = 1188  ATK = 91.80000000000001  DEF = 25
+  Speed     = 118  Range = 69
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3.4, cd 14s)
+
+--------------------------------------------------
+[UNIT] Buyon
+  ID        = monster_buyon
+  Name      = Buyon
+  World     = DragonBall
+  Element   = Fire
+  Class     = Tank
+  Playable  = false
+  HP        = 1678  ATK = 85.1  DEF = 30
+  Speed     = 100  Range = 76
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x3.6, cd 13s)
+
+--------------------------------------------------
+[UNIT] Armoured Hollow
+  ID        = hollow_armored
+  Name      = Armoured Hollow
+  World     = Bleach
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 1300  ATK = 95  DEF = 40
+  Speed     = 90  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.2, cd 14s)
+
+--------------------------------------------------
+[UNIT] Frost Hollow
+  ID        = hollow_frost
+  Name      = Frost Hollow
+  World     = Bleach
+  Element   = Water
+  Class     = Tank
+  Playable  = false
+  HP        = 1100  ATK = 108  DEF = 30
+  Speed     = 115  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.2, cd 14s)
+
+--------------------------------------------------
+[UNIT] Shell Giant
+  ID        = hollow_shell_giant
+  Name      = Shell Giant
+  World     = Bleach
+  Element   = Dark
+  Class     = Tank
+  Playable  = false
+  HP        = 2400  ATK = 120  DEF = 55
+  Speed     = 70  Range = 70
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.2, cd 14s)
+
+--------------------------------------------------
+[UNIT] Hive Queen
+  ID        = hollow_hive_queen
+  Name      = Hive Queen
+  World     = Bleach
+  Element   = Leaf
+  Class     = Tank
+  Playable  = false
+  HP        = 2600  ATK = 165  DEF = 60
+  Speed     = 95  Range = 90
+  Basic     = (basic attack)
+  Ultimate  = (ultimate)  (mult x2.6, cd 11s)
